@@ -1,6 +1,151 @@
 {
  "content": [
   {
+   "id": "116816",
+   "starter": "Un desafío que muchas personas intentaron conseguir."
+  },
+  {
+   "id": "116817",
+   "starter": "Una cosa que es verde y ficticia."
+  },
+  {
+   "id": "116821",
+   "starter": "Una cosa que es brillante y muy, pero muy fenomenal."
+  },
+  {
+   "id": "116826",
+   "starter": "¡Esa cosa colorida que todos adoran!"
+  },
+  {
+   "id": "116898",
+   "starter": "Esa cosa que es famosamente confusa."
+  },
+  {
+   "id": "116905",
+   "starter": "Esa cosa muy frágil que ves todos los días."
+  },
+  {
+   "id": "117148",
+   "starter": "Esa cosa peligrosa que solo ves en películas."
+  },
+  {
+   "id": "117155",
+   "starter": "Esa cosa que es pequeña, y de la que suelen haber millones."
+  },
+  {
+   "id": "117260",
+   "starter": "Esa cosa que se mueve y se rompe seguido."
+  },
+  {
+   "id": "117553",
+   "starter": "Esa cosa que explicaban en la escuela que MÁS O MENOS recuerdas."
+  },
+  {
+   "id": "117554",
+   "starter": "Esa cosa de la que amigos de toda la vida hablan al final de la noche."
+  },
+  {
+   "id": "117559",
+   "starter": "Esa cosa que está en el cielo y te hace sentir cómodo."
+  },
+  {
+   "id": "117562",
+   "starter": "Esa cosa rompible que es divertida de arreglar."
+  },
+  {
+   "id": "117577",
+   "starter": "Esa cosa que es de la vieja escuela, ¡peeeeero está por volver!"
+  },
+  {
+   "id": "117680",
+   "starter": "Esa cosa que es un poco vergonzosa, pero fácil de ocultar."
+  },
+  {
+   "id": "117685",
+   "starter": "Ese lugar concurrido que encima cuesta un dineral."
+  },
+  {
+   "id": "117694",
+   "starter": "Esa cosa que es pequeña y ficticia."
+  },
+  {
+   "id": "117706",
+   "starter": "Esa cosa tuya que felizmente le darías a un amigo/a."
+  },
+  {
+   "id": "117737",
+   "starter": "Esa cosa que es cara, y encima FEA."
+  },
+  {
+   "countrySpecific": true,
+   "id": "117740",
+   "starter": "Ese lugar al que tu escuela SIEMPRE organiza una excursión."
+  },
+  {
+   "id": "117744",
+   "starter": "Esa cosa cotidiana que tienes que abrir para usar."
+  },
+  {
+   "id": "117764",
+   "starter": "Esa cosa grande que crece con el tiempo."
+  },
+  {
+   "id": "117834",
+   "starter": "Esa cosa húmeda que está afuera de la casa."
+  },
+  {
+   "id": "117836",
+   "starter": "Esa cosa que ocurre ahí nomás que llega la primavera."
+  },
+  {
+   "id": "117837",
+   "starter": "Esa cosa que es roja y súper molesta."
+  },
+  {
+   "id": "117941",
+   "starter": "Esa cosa que ves en las ciudades grandes, pero no en los suburbios."
+  },
+  {
+   "id": "117962",
+   "starter": "Esa cosa que, si la vieras fuera de tu ventana, implica que va a ser un día que te quedas adentro."
+  },
+  {
+   "id": "117992",
+   "starter": "Esa cosa que algunos hacen casualmente, pero por la que otros reciben trofeos."
+  },
+  {
+   "id": "117994",
+   "starter": "Esa cosa que es ligera y suele venir en pilas."
+  },
+  {
+   "id": "118010",
+   "starter": "Esa cosa que PUEDE flotar, pero no quisieras que se humedezca."
+  },
+  {
+   "id": "118019",
+   "starter": "Esa cosa que se la lleva el viento con facilidad."
+  },
+  {
+   "id": "118025",
+   "starter": "Esa cosa que te costaría MUCHO romper."
+  },
+  {
+   "id": "118656",
+   "starter": "Esa cosa a la que las personas suelen tomarle muchas fotos."
+  },
+  {
+   "id": "118721",
+   "starter": "Esa cosa que miras seguido para ver si cambió."
+  },
+  {
+   "id": "118770",
+   "starter": "Esa cosa que ves e inmediatamente quieres meterte dentro o subirte encima."
+  },
+  {
+   "id": "118863",
+   "starter": "Esa persona que TIENE que ser fotografiada."
+  },
+  {
    "id": "116811",
    "starter": "Ese lugar al que vas si tienes que terminar toda tu tarea."
   },
