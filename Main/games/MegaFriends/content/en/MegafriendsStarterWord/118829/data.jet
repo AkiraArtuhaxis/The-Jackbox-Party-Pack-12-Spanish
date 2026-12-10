@@ -1,0 +1,15 @@
+{
+ "fields": [
+  {
+   "t": "B",
+   "v": "true",
+   "n": "HasTextAudio"
+  },
+  {
+   "t": "A",
+   "v": "text",
+   "n": "TextAudio",
+   "s": "¿Qué es esa cosa sobre la que tuviste que hacer una presentación en la escuela?"
+  }
+ ]
+}
