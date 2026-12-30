@@ -120,13 +120,6 @@
    "id": "115935"
   },
   {
-   "altText": "Illustration of a smiling businessman clenching his hands like a giddy child.",
-   "category": "WILDCARD-ART",
-   "expression": "NONE",
-   "gender": "NONE",
-   "id": "115936"
-  },
-  {
    "altText": "Photo of a blond man with a slightly goofy surprised expression.",
    "category": "PHOTO-HUMAN",
    "expression": "EXPRESSIVE",
@@ -561,7 +554,7 @@
    "id": "116108"
   },
   {
-   "altText": "Photo of a woman in a white dress shirt, black vest and heavy \"goth\" makeup with spiked hair looking shocked",
+   "altText": "Photo of a woman in a white dress shirt, black vest and heavy “goth” makeup with spiked hair looking shocked",
    "category": "PHOTO-HUMAN",
    "expression": "EXPRESSIVE",
    "gender": "FEMALE",
@@ -1325,25 +1318,11 @@
    "x": false
   },
   {
-   "altText": "Photo of a fluffy white dog with its tongue out and a maroon collar sitting on someoneâ€™s lap in an Adirondack chair.",
+   "altText": "Photo of a fluffy white dog with its tongue out and a maroon collar sitting on someone’s lap in an Adirondack chair.",
    "category": "WILDCARD-ANIMAL",
    "expression": "NONE",
    "gender": "NONE",
    "id": "120300"
-  },
-  {
-   "altText": "Close-up photo of an orange tabby cat with big white whiskers and a pink tongue sticking way out.",
-   "category": "WILDCARD-ANIMAL",
-   "expression": "NONE",
-   "gender": "NONE",
-   "id": "120301"
-  },
-  {
-   "altText": "Photo of a black and white kitten with a pink nose and mouth, large white whiskers and a surprised look.",
-   "category": "WILDCARD-ANIMAL",
-   "expression": "NONE",
-   "gender": "NONE",
-   "id": "120302"
   },
   {
    "altText": "Photo of a young woman with long brown hair in a white and pink sweater looking upwards with a surprised, wide-eyed look.",

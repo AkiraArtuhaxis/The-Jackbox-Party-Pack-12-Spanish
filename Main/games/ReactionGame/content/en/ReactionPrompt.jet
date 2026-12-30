@@ -22,10 +22,46 @@
   },
   {
    "category": "EMOTIVE",
+   "id": "115901",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando escuchas un sonido como un silbido desde tu bote salvavidas"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "115902",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando eres rescatado después de quedar varado en una isla desierta por 20 años"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
    "id": "115904",
    "position": "FIRST",
    "prompts": [
     "Tu cara cuando tienes un secreto exquisito... ¡pero nunca lo compartirás!"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "TRANSFORMATIVE",
+   "id": "115905",
+   "position": "SECOND",
+   "prompts": [
+    "Tu cara cuando solo vas al gimnasio en el “día de barbilla”"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "115927",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando la alarma del auto de enfrente lleva tres horas sonando"
    ],
    "selfieDirection": ""
   },
@@ -49,6 +85,15 @@
    "selfieDirection": ""
   },
   {
+   "category": "EMOTIVE",
+   "id": "115931",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando eres una mamá ocupada que necesita un descanso"
+   ],
+   "selfieDirection": ""
+  },
+  {
    "category": "TRANSFORMATIVE",
    "id": "115964",
    "position": "SECOND",
@@ -66,6 +111,15 @@
    ],
    "selfieDirection": "",
    "x": true
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "115969",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando quien canta el himno nacional le erra a la nota"
+   ],
+   "selfieDirection": ""
   },
   {
    "category": "EMOTIVE",
@@ -212,6 +266,17 @@
   },
   {
    "category": "EMOTIVE",
+   "countrySpecific": true,
+   "id": "116019",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando ves al presidente pasar caminando"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "EMOTIVE",
    "id": "116020",
    "position": "FIRST",
    "prompts": [
@@ -219,6 +284,15 @@
    ],
    "selfieDirection": "",
    "x": true
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116055",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando es tu primera visita al dentista"
+   ],
+   "selfieDirection": ""
   },
   {
    "category": "EMOTIVE",
@@ -238,6 +312,25 @@
    ],
    "selfieDirection": "",
    "starterContent": false
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116058",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando el auto enfrente tuyo no pone señal de giro"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116059",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando se pasaron con tu botox"
+   ],
+   "selfieDirection": "",
+   "x": true
   },
   {
    "category": "EMOTIVE",
@@ -264,6 +357,15 @@
    "position": "FIRST",
    "prompts": [
     "Tu cara cuando acabas de comer sushi de gasolinería"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116123",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando cruzas miradas con alguien en el vestuario del gimnasio"
    ],
    "selfieDirection": ""
   },
@@ -326,6 +428,16 @@
   },
   {
    "category": "EMOTIVE",
+   "id": "116163",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando se te cae tu botella de metal en un momento de silencio"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "EMOTIVE",
    "countrySpecific": true,
    "id": "116165",
    "position": "FIRST",
@@ -340,6 +452,15 @@
    "position": "FIRST",
    "prompts": [
     "Tu cara cuando alguien abre su figura de Venom sellada"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116167",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando el bote salvavidas va a saltar por una cascada enorme"
    ],
    "selfieDirection": ""
   },
@@ -363,6 +484,24 @@
   },
   {
    "category": "EMOTIVE",
+   "id": "116171",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando están remolcando tu auto"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116172",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando estás en el océano y las algas tocan tu pierna"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
    "id": "116173",
    "position": "FIRST",
    "prompts": [
@@ -381,12 +520,40 @@
   },
   {
    "category": "EMOTIVE",
+   "id": "116176",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando tu dentista dice “abrí más grande”"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116177",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando estás viendo por la mirilla luego de que toquen la puerta cuando no esperabas a nadie"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
    "id": "116178",
    "position": "FIRST",
    "prompts": [
     "Tu cara cuando tienes un pelo atragantado en la garganta"
    ],
    "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116179",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando te tocaron dos ases en el póker"
+   ],
+   "selfieDirection": "",
+   "x": true
   },
   {
    "category": "EMOTIVE",
@@ -407,6 +574,24 @@
    ],
    "selfieDirection": "",
    "starterContent": false
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116256",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando el o la bibliotecaria se saca las gafas y sacude su pelazo"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116257",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando ves la aleta de un tiburón blanco encima del agua"
+   ],
+   "selfieDirection": ""
   },
   {
    "category": "EMOTIVE",
@@ -448,11 +633,29 @@
    "x": true
   },
   {
+   "category": "EMOTIVE",
+   "id": "116262",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando tú eres el candidato y tú apruebas este mensaje"
+   ],
+   "selfieDirection": ""
+  },
+  {
    "category": "TRANSFORMATIVE",
    "id": "116264",
    "position": "SECOND",
    "prompts": [
     "Tu cara cuando salvas el mundo con el poder de la canción"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116266",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando un compañero de la secundaria quiere meterte en su negocio de cripto"
    ],
    "selfieDirection": ""
   },
@@ -778,6 +981,24 @@
    "starterContent": false
   },
   {
+   "category": "EMOTIVE",
+   "id": "116689",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando eres una estrella de fútbol que ha sido apenas tocada por un oponente"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116692",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando RRHH rechaza tu idea de “Viernes de Fuente de Queso”"
+   ],
+   "selfieDirection": ""
+  },
+  {
    "category": "TRANSFORMATIVE",
    "id": "116695",
    "position": "SECOND",
@@ -891,6 +1112,15 @@
    ],
    "selfieDirection": "",
    "starterContent": false
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "116878",
+   "position": "THIRD",
+   "prompts": [
+    "Como un forajido que aterroriza el viejo oeste"
+   ],
+   "selfieDirection": ""
   },
   {
    "category": "CASTING-CALL",
@@ -1175,7 +1405,7 @@
    "starterContent": false
   },
   {
-   "category": "CAPTION",
+   "category": "CASTING-CALL",
    "id": "117415",
    "position": "THIRD",
    "prompts": [
@@ -1193,6 +1423,15 @@
    ],
    "selfieDirection": "",
    "x": true
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "117419",
+   "position": "THIRD",
+   "prompts": [
+    "Como un matón algo bruto"
+   ],
+   "selfieDirection": ""
   },
   {
    "category": "CASTING-CALL",
@@ -1233,6 +1472,15 @@
   },
   {
    "category": "CASTING-CALL",
+   "id": "117434",
+   "position": "THIRD",
+   "prompts": [
+    "Como la calabaza ganadora de un concurso de tallado"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
    "id": "117435",
    "position": "THIRD",
    "prompts": [
@@ -1240,6 +1488,15 @@
    ],
    "selfieDirection": "",
    "starterContent": false
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "117436",
+   "position": "THIRD",
+   "prompts": [
+    "Como un experimento que salió terriblemente mal"
+   ],
+   "selfieDirection": ""
   },
   {
    "category": "CASTING-CALL",
@@ -1259,6 +1516,16 @@
    ],
    "selfieDirection": "",
    "x": true
+  },
+  {
+   "category": "CASTING-CALL",
+   "countrySpecific": true,
+   "id": "117445",
+   "position": "THIRD",
+   "prompts": [
+    "Como un guardaparques que se toma su trabajo muy en serio"
+   ],
+   "selfieDirection": ""
   },
   {
    "category": "CASTING-CALL",
@@ -1291,10 +1558,29 @@
   },
   {
    "category": "CASTING-CALL",
+   "countrySpecific": true,
+   "id": "117517",
+   "position": "THIRD",
+   "prompts": [
+    "Como un granjero harto del mundo en el medio de una tormenta"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
    "id": "117519",
    "position": "THIRD",
    "prompts": [
     "Como la mascota de una pizzería mediocre"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "117521",
+   "position": "THIRD",
+   "prompts": [
+    "Como una criatura del bosque amigable"
    ],
    "selfieDirection": ""
   },
@@ -1328,6 +1614,15 @@
   },
   {
    "category": "CASTING-CALL",
+   "id": "117528",
+   "position": "THIRD",
+   "prompts": [
+    "Como un personaje conocido como “el Rey de todos los millonarios”"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
    "id": "117530",
    "position": "THIRD",
    "prompts": [
@@ -1335,6 +1630,15 @@
    ],
    "selfieDirection": "",
    "starterContent": false
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "117642",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando pierdes tus dientes en televisión en vivo"
+   ],
+   "selfieDirection": ""
   },
   {
    "category": "EMOTIVE",
@@ -1366,6 +1670,24 @@
   },
   {
    "category": "EMOTIVE",
+   "id": "117747",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando muerdes tu sándwich “vegano” y tiene MAYONESA"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "117748",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando alguien empuja tu cara con fuerza hacia tu torta de cumpleaños"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
    "id": "117749",
    "position": "FIRST",
    "prompts": [
@@ -1381,6 +1703,16 @@
     "Tu cara al mirar un eclipse solar sin protección visual"
    ],
    "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "117756",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando le dices “mamá” a tu maestra"
+   ],
+   "selfieDirection": "",
+   "x": false
   },
   {
    "category": "EMOTIVE",
@@ -1478,6 +1810,15 @@
   },
   {
    "category": "EMOTIVE",
+   "id": "117781",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando la fila para el baño se extiende por toda la cuadra"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
    "id": "117783",
    "position": "FIRST",
    "prompts": [
@@ -1534,6 +1875,16 @@
   },
   {
    "category": "EMOTIVE",
+   "id": "117878",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando tu jefe se dirige a ti como “peón” por quinta vez en el día"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "EMOTIVE",
    "id": "117879",
    "position": "FIRST",
    "prompts": [
@@ -1577,6 +1928,24 @@
    "position": "THIRD",
    "prompts": [
     "Como el científico experto al que nadie escucha"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "117969",
+   "position": "THIRD",
+   "prompts": [
+    "Como un mutante que creció en las alcantarillas"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "117971",
+   "position": "THIRD",
+   "prompts": [
+    "Como el valiente capitán de una nave espacial"
    ],
    "selfieDirection": ""
   },
@@ -1777,6 +2146,15 @@
   },
   {
    "category": "EMOTIVE",
+   "id": "118250",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando alguien empieza a hacer pogo en el concierto de jazz suave"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
    "id": "118251",
    "position": "FIRST",
    "prompts": [
@@ -1840,6 +2218,15 @@
    ],
    "selfieDirection": "",
    "starterContent": false
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "118258",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando hacen un chiste grosero a costas de una señorita"
+   ],
+   "selfieDirection": ""
   },
   {
    "category": "EMOTIVE",
@@ -1908,6 +2295,15 @@
    ],
    "selfieDirection": "",
    "starterContent": false
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118326",
+   "position": "THIRD",
+   "prompts": [
+    "Como el nuevo villano de una película basada en un cómic de segunda"
+   ],
+   "selfieDirection": ""
   },
   {
    "category": "CASTING-CALL",
@@ -2154,6 +2550,15 @@
   },
   {
    "category": "EMOTIVE",
+   "id": "118457",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando el apretón de manos está durando mucho más que lo que debería"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
    "id": "118458",
    "position": "FIRST",
    "prompts": [
@@ -2176,7 +2581,7 @@
    "id": "118461",
    "position": "FIRST",
    "prompts": [
-    "Tu cara cuando el jurado te declara “No culpable”"
+    "Tu cara cuando el jurado te declara “no culpable”"
    ],
    "selfieDirection": ""
   },
@@ -2218,6 +2623,15 @@
   },
   {
    "category": "CASTING-CALL",
+   "id": "118473",
+   "position": "THIRD",
+   "prompts": [
+    "Como el líder de una banda de motoqueros"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
    "id": "118474",
    "position": "THIRD",
    "prompts": [
@@ -2225,6 +2639,25 @@
    ],
    "selfieDirection": "",
    "starterContent": false
+  },
+  {
+   "category": "CASTING-CALL",
+   "countrySpecific": true,
+   "id": "118476",
+   "position": "THIRD",
+   "prompts": [
+    "Como un globo gigante en el desfile de Acción de Gracias"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118477",
+   "position": "THIRD",
+   "prompts": [
+    "Como un nuevo delincuente en El club de los cinco"
+   ],
+   "selfieDirection": ""
   },
   {
    "category": "CASTING-CALL",
@@ -2295,6 +2728,15 @@
   },
   {
    "category": "CASTING-CALL",
+   "id": "118501",
+   "position": "THIRD",
+   "prompts": [
+    "Como un adorable alienígena tratando de llegar a casa"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
    "id": "118505",
    "position": "THIRD",
    "prompts": [
@@ -2304,10 +2746,29 @@
   },
   {
    "category": "CASTING-CALL",
+   "countrySpecific": true,
+   "id": "118507",
+   "position": "THIRD",
+   "prompts": [
+    "Como el policía del medio oeste justo después del duelo del mediodía"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
    "id": "118509",
    "position": "THIRD",
    "prompts": [
     "Como una gárgola viviente de una catedral antigua"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118511",
+   "position": "THIRD",
+   "prompts": [
+    "Como modelo de la última moda en la pasarela"
    ],
    "selfieDirection": ""
   },
@@ -2346,6 +2807,16 @@
     "Tu cara cuando estás solo en tu casa por la noche y una puerta se abre leeeentamente"
    ],
    "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118561",
+   "position": "THIRD",
+   "prompts": [
+    "Como el asesino en una película de terror"
+   ],
+   "selfieDirection": "",
+   "x": true
   },
   {
    "category": "CASTING-CALL",
@@ -2408,6 +2879,15 @@
   },
   {
    "category": "CASTING-CALL",
+   "id": "118568",
+   "position": "THIRD",
+   "prompts": [
+    "Como el anfitrión de un programa de tele por la noche"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
    "id": "118569",
    "position": "THIRD",
    "prompts": [
@@ -2445,10 +2925,29 @@
   },
   {
    "category": "CASTING-CALL",
+   "id": "118573",
+   "position": "THIRD",
+   "prompts": [
+    "Como un asesino serial peligrosamente inteligente"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "CASTING-CALL",
    "id": "118574",
    "position": "THIRD",
    "prompts": [
     "Como uno/a de los Trolls"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118575",
+   "position": "THIRD",
+   "prompts": [
+    "Como la nueva Pitufina"
    ],
    "selfieDirection": ""
   },
@@ -2490,6 +2989,16 @@
    "starterContent": false
   },
   {
+   "category": "EMOTIVE",
+   "id": "118582",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando te das cuenta que estás teniendo una crisis de la mediana edad"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
    "category": "PLAYER",
    "id": "118585",
    "position": "SECOND",
@@ -2517,6 +3026,26 @@
    ],
    "selfieDirection": "",
    "starterContent": false
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118589",
+   "position": "THIRD",
+   "prompts": [
+    "Como una glamorosa y ultra fabulosa drag queen"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118590",
+   "position": "THIRD",
+   "prompts": [
+    "Como el jubilado o jubilada más sexy de la costa"
+   ],
+   "selfieDirection": "",
+   "x": true
   },
   {
    "category": "CASTING-CALL",
@@ -2688,6 +3217,15 @@
    ],
    "selfieDirection": "",
    "starterContent": false
+  },
+  {
+   "category": "CAPTION",
+   "id": "118636",
+   "position": "SECOND",
+   "prompts": [
+    "La cara de alguien diciendo “¡Tengo muchas, [i]MUCHÍSIMAS[/i] ganas de ir al baño!”"
+   ],
+   "selfieDirection": ""
   },
   {
    "category": "CAPTION",
@@ -3056,6 +3594,15 @@
   },
   {
    "category": "EMOTIVE",
+   "id": "119068",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando la anestesia comienza a hacer efecto"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
    "id": "119069",
    "position": "FIRST",
    "prompts": [
@@ -3157,6 +3704,15 @@
   },
   {
    "category": "EMOTIVE",
+   "id": "119090",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando tu pareja te cuenta una historia que ya has escuchado 200 veces"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
    "id": "119091",
    "position": "FIRST",
    "prompts": [
@@ -3181,6 +3737,16 @@
     "Tu cara en tu 60ma flexión de brazos"
    ],
    "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "119095",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando ves una ardilla y tiras demasiado fuerte de tu correa"
+   ],
+   "selfieDirection": "",
+   "x": false
   },
   {
    "category": "EMOTIVE",
@@ -3240,10 +3806,37 @@
   },
   {
    "category": "EMOTIVE",
+   "id": "119124",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando ves un montón de fuegos artificiales y estás sosteniendo un fósforo"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "119125",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando actúas moralmente superior porque no tienes televisor"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
    "id": "119126",
    "position": "FIRST",
    "prompts": [
     "Tu cara cuando te quedas dormido/a y tus niños te maquillan"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "119127",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando no recuerdas dónde pusiste las llaves"
    ],
    "selfieDirection": ""
   },
@@ -3379,7 +3972,17 @@
     "Tu cara cuando accidentalmente arrollas un Minion"
    ],
    "selfieDirection": "",
-   "starterContent": false
+   "starterContent": false,
+   "x": true
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "119164",
+   "position": "THIRD",
+   "prompts": [
+    "Como una criatura marina en una película animada bajo el agua"
+   ],
+   "selfieDirection": ""
   },
   {
    "category": "CASTING-CALL",
@@ -3510,6 +4113,15 @@
    "selfieDirection": ""
   },
   {
+   "category": "EMOTIVE",
+   "id": "119193",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando alguien menciona el corte de pelo que nos habían dicho a todos que no había que mencionar"
+   ],
+   "selfieDirection": ""
+  },
+  {
    "category": "TRANSFORMATIVE",
    "id": "119194",
    "position": "SECOND",
@@ -3558,10 +4170,41 @@
   },
   {
    "category": "CASTING-CALL",
+   "countrySpecific": true,
+   "id": "119210",
+   "position": "THIRD",
+   "prompts": [
+    "Como un desquiciado predicador del siglo 19"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "CASTING-CALL",
+   "countrySpecific": true,
+   "id": "119211",
+   "position": "THIRD",
+   "prompts": [
+    "Como el pueblerino callado que no vio a nadie asesinar a nadie"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "CASTING-CALL",
    "id": "119212",
    "position": "THIRD",
    "prompts": [
     "Como un jugador de tenis que se enloquece en un partido de campeonato"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "119213",
+   "position": "THIRD",
+   "prompts": [
+    "Como un cerdo que lucha contra el crimen"
    ],
    "selfieDirection": ""
   },
@@ -3646,6 +4289,34 @@
   },
   {
    "category": "CASTING-CALL",
+   "id": "119239",
+   "position": "THIRD",
+   "prompts": [
+    "Como alguien de otra dimensión que es ligeramente diferente a nosotros"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "119240",
+   "position": "THIRD",
+   "prompts": [
+    "Como un cruel general militar insensibilizado por la guerra"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "119241",
+   "position": "THIRD",
+   "prompts": [
+    "Como el abuelo travieso que enseña malas lecciones de vida"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
    "id": "119242",
    "position": "THIRD",
    "prompts": [
@@ -3678,6 +4349,15 @@
    "position": "THIRD",
    "prompts": [
     "Como un/a estudiante de arte extravagante que es taaaan espontáneo/a"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "119270",
+   "position": "THIRD",
+   "prompts": [
+    "Como un alien sin boca del planeta Tentácula"
    ],
    "selfieDirection": ""
   },
@@ -3859,6 +4539,33 @@
   },
   {
    "category": "TRANSFORMATIVE",
+   "id": "119622",
+   "position": "SECOND",
+   "prompts": [
+    "Tu cara cuando te encogieron a un tamaño microscópico para luchar los virus en un cuerpo humano"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "TRANSFORMATIVE",
+   "id": "119624",
+   "position": "SECOND",
+   "prompts": [
+    "Tu cara cuando acabas de tragar un pavo asado entero en un solo bocado"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "TRANSFORMATIVE",
+   "id": "119625",
+   "position": "SECOND",
+   "prompts": [
+    "Tu cara cuando chocas directo en una piedra que tenía un túnel pintado sobre ella"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "TRANSFORMATIVE",
    "id": "119626",
    "position": "SECOND",
    "prompts": [
@@ -3877,6 +4584,15 @@
    "x": true
   },
   {
+   "category": "TRANSFORMATIVE",
+   "id": "119628",
+   "position": "SECOND",
+   "prompts": [
+    "Tu cara cuando la babosa viva que te tragaste está intentando salir"
+   ],
+   "selfieDirection": ""
+  },
+  {
    "category": "EMOTIVE",
    "id": "119645",
    "position": "FIRST",
@@ -3892,6 +4608,25 @@
    "position": "SECOND",
    "prompts": [
     "La cara de alguien diciendo \"¡Nunca tienes demasiados gatos!\""
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "119712",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando te das cuenta que la persona corriendo hacia el ascensor no va a llegar"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "countrySpecific": true,
+   "id": "119740",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando eres la mascota de tu escuela pero hacen 40 grados bajo la máscara"
    ],
    "selfieDirection": ""
   },
@@ -3914,6 +4649,52 @@
    "selfieDirection": ""
   },
   {
+   "category": "CAPTION",
+   "id": "119782",
+   "position": "SECOND",
+   "prompts": [
+    "La cara de alguien diciendo “¡Vengan todos al mejor espectáculo en el mundo!”"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CAPTION",
+   "id": "119783",
+   "position": "SECOND",
+   "prompts": [
+    "La cara de alguien diciendo “¡Funciona, doctor, el tratamiento funciona!”"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "PLAYER",
+   "id": "119788",
+   "position": "SECOND",
+   "prompts": [
+    "Tu cara cuando {{PLAYER}} mete una cucharada de su comida en tu boca"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "119944",
+   "position": "THIRD",
+   "prompts": [
+    "Como un dios del trueno"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "TRANSFORMATIVE",
+   "id": "119945",
+   "position": "SECOND",
+   "prompts": [
+    "Tu cara cuando finalmente ves cómo los tritones de la Atlántida van al baño"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
    "category": "TRANSFORMATIVE",
    "id": "119946",
    "position": "SECOND",
@@ -3933,10 +4714,29 @@
   },
   {
    "category": "TRANSFORMATIVE",
+   "id": "119949",
+   "position": "SECOND",
+   "prompts": [
+    "Tu cara cuando ves a alguien sexy y de repente haces “¡AWUGA! ¡JACHI MACHI! ¡JA-CHA-CHA-CHA-CHA!”"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "TRANSFORMATIVE",
    "id": "119950",
    "position": "SECOND",
    "prompts": [
     "Tu cara cuando caes en un montón de curitas usadas y húmedas"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "TRANSFORMATIVE",
+   "id": "119953",
+   "position": "SECOND",
+   "prompts": [
+    "Tu cara cuando estás flotando hacia el tentador aroma de un delicioso pastel"
    ],
    "selfieDirection": ""
   },
@@ -4001,6 +4801,51 @@
    "position": "SECOND",
    "prompts": [
     "Tu cara cuando escuchas que {{PLAYER}} “va a intentar hacer stand-up”"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "TRANSFORMATIVE",
+   "id": "122841",
+   "position": "SECOND",
+   "prompts": [
+    "Tu cara cuando mantienes el calor del huevo de un petirrojo en tu boca"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "122866",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando intentas llamar la atención del azafata"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "122867",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando tratas de callar a los niños que están haciendo un alboroto en tu biblioteca"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "122868",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando mientes al mesero diciendo que tu comida fue buena"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "122869",
+   "position": "FIRST",
+   "prompts": [
+    "Tu cara cuando te das cuenta que el horrible olor corporal que hay viene de ti"
    ],
    "selfieDirection": ""
   }

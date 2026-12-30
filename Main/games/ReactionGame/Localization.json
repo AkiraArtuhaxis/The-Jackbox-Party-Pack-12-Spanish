@@ -36,7 +36,7 @@
       "LOBBY_SETTINGS_ICON_MOD_PLURAL": "MODS",
       "LOBBY_SETTINGS_ICON_MOD_SINGULAR": "MOD",
       "CONNECTING": "Conectando a los servicios de Jackbox Games",
-      "CONNECTING_DELAY": "La cosa va despacio…<br/>Comprueba tu conexión a Internet.",
+      "CONNECTING_DELAY": "La cosa va despacioâ€¦<br/>Comprueba tu conexión a Internet.",
       "AUDIENCE": "Público",
       "MODERATOR": "Moderador",
       "MODERATORS": "Moderadores",
@@ -53,7 +53,7 @@
       "POST_GAME_CHOICE_TITLE": "¿Jugar otra vez?",
       "TO_START_GAME": "para empezar",
       "TO_CANCEL_GAME": "para cancelar",
-      "PRELOADING_ON_SCREEN_PROMPT": "Cargando…",
+      "PRELOADING_ON_SCREEN_PROMPT": "Cargandoâ€¦",
       "WAITING_ON_MODERATION": "Esperando la moderación",
       "GLOBAL_ROOM_CODE_LABEL": "Código de sala",
       "GLOBAL_ROOM_CODE_AUDIENCE_LABEL": "Público",
@@ -140,7 +140,10 @@
       "CREDIT_LYRICS_36": "¡HYPERFACE!",
       "CREDIT_LYRICS_37": "¡HYPERFACE!",
       "CREDIT_LYRICS_38": "¡HYPERFACE!",
-      "CREDIT_LYRICS_39": "¡HYPERFACE!"
+      "CREDIT_LYRICS_39": "¡HYPERFACE!",
+      "ERROR_IMAGE_MODERATED": "Imagen removida por la moderación",
+      "ERROR_IMAGE_FAILED": "La imagen no se pudo enviar",
+      "ERROR_IMAGE_WAITING_CONTROLLER": "[error] UNA O MÁS IMÁGENES NO SE PUDIERON ENVIAR [/error]"
     },
     "fr": {
       "INTERNET_CONNECTED": "On vient de trouver Internet.",
