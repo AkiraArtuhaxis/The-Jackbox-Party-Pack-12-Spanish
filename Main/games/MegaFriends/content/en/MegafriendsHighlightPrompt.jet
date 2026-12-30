@@ -829,7 +829,7 @@
    "category": "SOLO-MEGAPAL",
    "familiarity": "STRANGERS",
    "id": "120005",
-   "prompt": "Cómo completaría nuestro amigo la frase: “¡Despacio! Cruce de {{BLANK}}”"
+   "prompt": "¿Cómo completaría nuestro amigo esta frase? “¡Despacio! Cruce de {{BLANK}}!”"
   },
   {
    "category": "SOLO",
@@ -914,7 +914,7 @@
    "category": "SOLO",
    "familiarity": "FRIENDS",
    "id": "120086",
-   "prompt": "¡Hora de pijamada! ¿Qué actividad nocturna planea para nosotros nuestro amigo?"
+   "prompt": "¡Hora de una pijamada! ¿Qué actividad nocturna planea para nosotros nuestro amigo?"
   },
   {
    "category": "SOLO",

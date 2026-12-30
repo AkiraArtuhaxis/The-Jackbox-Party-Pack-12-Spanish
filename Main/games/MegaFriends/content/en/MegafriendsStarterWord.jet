@@ -2,6 +2,92 @@
  "content": [
   {
    "category": "FILL-IN-BLANK",
+   "id": "117164",
+   "text": "Fobia a {{BLANK}}",
+   "x": true
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "117235",
+   "text": "Recorriendo {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "117239",
+   "text": "Los tres {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "117242",
+   "text": "Una membresía a {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118147",
+   "text": "Sueño {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118151",
+   "text": "{{BLANK}} sorpresa"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118152",
+   "text": "El gran {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118298",
+   "text": "Salven a {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118327",
+   "text": "¡Hora de {{BLANK}}!"
+  },
+  {
+   "category": "SMALL-STARTER",
+   "id": "118338",
+   "text": "¿Qué es esa cosa debajo de tu cama?"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118355",
+   "text": "La línea {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118635",
+   "text": "El efecto {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118678",
+   "text": "Una canción {{BLANK}}"
+  },
+  {
+   "category": "SMALL-STARTER",
+   "id": "118829",
+   "text": "¿Qué es esa cosa sobre la que tuviste que hacer una presentación en la escuela?"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118856",
+   "text": "{{BLANK}} ingenuo"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118857",
+   "text": "{{BLANK}} caliente"
+  },
+  {
+   "category": "FILL-IN-BLANK",
+   "id": "118858",
+   "text": "Pelea {{BLANK}}"
+  },
+  {
+   "category": "FILL-IN-BLANK",
    "id": "117163",
    "text": "Monte {{BLANK}}"
   },
