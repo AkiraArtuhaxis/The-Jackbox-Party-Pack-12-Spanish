@@ -87,7 +87,9 @@
     },
     {
      "adultContent": false,
-     "decoys": [],
+     "decoys": [
+      "¿probaste con sanguijuelas?"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -286,7 +288,7 @@
      "messages": [
       {
        "position": "TOP",
-       "text": "¡Me marcho! Y me llevo...."
+       "text": "¡Me marcho! Y me llevo..."
       }
      ]
     }
@@ -374,7 +376,7 @@
    "textColor": "BLACK"
   },
   {
-   "altText": "Regalos envueltos de distintos tamaños bajo un árbol de Navidad con guirnaldas dispersas sobre una alfombra roja.",
+   "altText": "Regalos envueltos de distintos tamaños bajo un árbol de Navidad entre guirnaldas dispersas sobre una alfombra roja.",
    "category": [
     "Christmas"
    ],
@@ -461,7 +463,9 @@
    "prompts": [
     {
      "adultContent": false,
-     "decoys": [],
+     "decoys": [
+      "yo, pero del futuro"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -471,6 +475,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "sommelier amateur"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -646,6 +653,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "jugo de pasas ilimitado"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -674,6 +684,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "una membresía Día"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -693,6 +706,9 @@
    "prompts": [
     {
      "adultContent": false,
+     "decoys": [
+      "óxido nítrico"
+     ],
      "messages": [
       {
        "position": "BOTTOM",
@@ -1506,6 +1522,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "mosquitos"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -1537,6 +1556,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "todo lo demás"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -1556,6 +1578,9 @@
    "prompts": [
     {
      "adultContent": false,
+     "decoys": [
+      ""
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -1565,6 +1590,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "una armadura completa"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -1574,6 +1602,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "Vibe-medicina"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -1630,7 +1661,7 @@
      "messages": [
       {
        "position": "TOP",
-       "text": "hooola vecino...."
+       "text": "hooola vecino..."
       }
      ]
     },
@@ -1645,7 +1676,7 @@
      ]
     },
     {
-     "adultContent": true,
+     "adultContent": false,
      "decoys": [
       "tu esposa"
      ],
@@ -1733,12 +1764,12 @@
      "messages": [
       {
        "position": "TOP",
-       "text": "Los nuevos vecinos resultaron ser...."
+       "text": "Los nuevos vecinos resultaron ser..."
       }
      ]
     },
     {
-     "adultContent": true,
+     "adultContent": false,
      "decoys": [
       "Idris Elba! Por si acaso.",
       "una vida criminal",
@@ -1774,6 +1805,9 @@
    "prompts": [
     {
      "adultContent": false,
+     "decoys": [
+      "sííííí día de spa"
+     ],
      "messages": [
       {
        "position": "BOTTOM",
@@ -1853,7 +1887,9 @@
     },
     {
      "adultContent": false,
-     "decoys": [],
+     "decoys": [
+      "Tengo 10 mil años"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -1864,7 +1900,7 @@
     {
      "adultContent": false,
      "decoys": [
-      "dinero"
+      "pagar de antemano"
      ],
      "messages": [
       {
@@ -1971,6 +2007,9 @@
    "prompts": [
     {
      "adultContent": false,
+     "decoys": [
+      "basura de todo tipo"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -2174,8 +2213,7 @@
     {
      "adultContent": false,
      "decoys": [
-      "Comer un omelet relleno de billetes",
-      "Proveer empleos a la población desagradecida"
+      "comer un omelet relleno de billetes"
      ],
      "messages": [
       {
@@ -2332,6 +2370,9 @@
    "prompts": [
     {
      "adultContent": false,
+     "decoys": [
+      "Soy un caballo"
+     ],
      "messages": [
       {
        "position": "BOTTOM",
@@ -2341,6 +2382,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "mi casa. ¿qué? había que intentarlo"
+     ],
      "messages": [
       {
        "position": "BOTTOM",
@@ -2407,6 +2451,9 @@
    "prompts": [
     {
      "adultContent": false,
+     "decoys": [
+      "Sombreros de copa"
+     ],
      "messages": [
       {
        "position": "BOTTOM",
@@ -2416,6 +2463,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "omaigod paráááá"
+     ],
      "messages": [
       {
        "position": "BOTTOM",
@@ -2425,10 +2475,11 @@
     },
     {
      "adultContent": false,
+     "decoys": [],
      "messages": [
       {
        "position": "BOTTOM",
-       "text": "Ahora tendrás que trabajar como un pobre…"
+       "text": "Ahora tendré que trabajar como un pobre…"
       }
      ]
     }
@@ -2444,7 +2495,9 @@
    "prompts": [
     {
      "adultContent": false,
-     "decoys": [],
+     "decoys": [
+      "romperla esquiando en la montaña"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -2454,7 +2507,9 @@
     },
     {
      "adultContent": false,
-     "decoys": [],
+     "decoys": [
+      "jaja no lo entenderías"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -2717,7 +2772,7 @@
      ]
     }
    ],
-   "textColor": "BLACK",
+   "textColor": "WHITE",
    "x": true
   },
   {
@@ -2741,6 +2796,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "Enrique VIII"
+     ],
      "messages": [
       {
        "position": "BOTTOM",
@@ -2749,7 +2807,7 @@
      ]
     }
    ],
-   "textColor": "BLACK",
+   "textColor": "WHITE",
    "x": true
   },
   {
@@ -2761,6 +2819,9 @@
    "prompts": [
     {
      "adultContent": false,
+     "decoys": [
+      "si saben a lo que me refiero"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -2770,6 +2831,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "paparruchas"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -2779,6 +2843,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "Estaba justo aquí. Lo tenía a mano. Un segundo."
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -2788,6 +2855,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "solo guantes"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -2841,7 +2911,9 @@
    "prompts": [
     {
      "adultContent": false,
-     "decoys": [],
+     "decoys": [
+      "¡PLATA! vacíen esos bolsillos"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -2850,7 +2922,7 @@
      ]
     },
     {
-     "adultContent": true,
+     "adultContent": false,
      "decoys": [
       "Galletas y una Coca Light. Se cancelan entre sí."
      ],
@@ -2863,7 +2935,7 @@
     }
    ],
    "textColor": "BLACK",
-   "x": true
+   "x": false
   },
   {
    "altText": "Ilustración victoriana de Papá Noel dentro de una biblioteca, en un escritorio de madera, leyendo un libro enorme de nombres.",
@@ -3005,7 +3077,7 @@
    "textColor": "BLACK"
   },
   {
-   "altText": "A 1960s  woman in a dress and apron holding up a large cake on a glass cake stand, half smiling awkwardly.",
+   "altText": "A 1960s woman in a dress and apron holding up a large cake on a glass cake stand, half smiling awkwardly.",
    "category": [
     "Birthday"
    ],
@@ -3230,7 +3302,7 @@
      "messages": [
       {
        "position": "TOP",
-       "text": "El gato dice miau. El gato malvado dice.."
+       "text": "El gato dice miau. El gato malvado dice..."
       }
      ]
     },
@@ -3383,6 +3455,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "me ayudas a sacarme esto de la cabeza"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -3423,7 +3498,9 @@
     },
     {
      "adultContent": false,
-     "decoys": [],
+     "decoys": [
+      "una red gigante"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -3516,7 +3593,7 @@
    "textColor": "WHITE"
   },
   {
-   "altText": "A man in a palid shirt and hockey mask lunging towards the camera with axe raised.",
+   "altText": "A man in a plaid shirt and hockey mask lunging towards the camera with axe raised.",
    "category": [
     "Halloween"
    ],
@@ -3560,7 +3637,7 @@
    "x": true
   },
   {
-   "altText": "Early photo of a balding man with slightly furrowed brows, bald on top but with hair and generous mutton chops sticking out.",
+   "altText": "Early photo of a balding man with slightly furrowed brows, bald on top but with hair and generous muttonchops sticking out.",
    "category": [
     "Victorian Valentine's Day"
    ],
@@ -3628,7 +3705,7 @@
    "textColor": "WHITE"
   },
   {
-   "altText": "Early photograph of a white-haired, serious man with long sideburns in a blue suit, seated in a living room.",
+   "altText": "Early photograph of a white-haired, serious man with long sideburns and a blue suit, seated in a living room.",
    "category": [
     "Victorian Valentine's Day"
    ],
@@ -3790,6 +3867,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "Bonnavaja y Clyde"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -3798,7 +3878,8 @@
      ]
     }
    ],
-   "textColor": "WHITE"
+   "textColor": "WHITE",
+   "x": true
   },
   {
    "altText": "Un joven señor del medioevo saliendo dramáticamente de un bote hacia un muelle, con dos mujeres con sombreros con forma de cono detrás de él.",
@@ -3847,6 +3928,9 @@
    "prompts": [
     {
      "adultContent": false,
+     "decoys": [
+      "siempre quise decir eso"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -3925,6 +4009,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "Bartolomé"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -3945,6 +4032,9 @@
    "prompts": [
     {
      "adultContent": false,
+     "decoys": [
+      "un tipo chill"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -3954,19 +4044,13 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "la feria medieval"
+     ],
      "messages": [
       {
        "position": "TOP",
        "text": "No puedes casarte con un hombre que conociste en..."
-      }
-     ]
-    },
-    {
-     "adultContent": false,
-     "messages": [
-      {
-       "position": "TOP",
-       "text": "Una cosa mejor para hacer antes que casarse:"
       }
      ]
     }
@@ -4028,6 +4112,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "su castillo, onda, es re raro"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -4059,6 +4146,9 @@
    "prompts": [
     {
      "adultContent": false,
+     "decoys": [
+      ""
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -4074,7 +4164,7 @@
      "messages": [
       {
        "position": "TOP",
-       "text": "¡Shh, es una trampa! Soy yo...."
+       "text": "¡Shh, es una trampa! Soy yo..."
       }
      ]
     },
@@ -4083,7 +4173,7 @@
      "messages": [
       {
        "position": "TOP",
-       "text": "Su majestad, por favor hazme el honor de...."
+       "text": "Su majestad, por favor hazme el honor de..."
       }
      ]
     }
@@ -4225,7 +4315,7 @@
     {
      "adultContent": false,
      "decoys": [
-      "es mi compa de cuaaaartooo"
+      "es mi compa de cuarto"
      ],
      "messages": [
       {
@@ -4357,7 +4447,7 @@
     }
    ],
    "textColor": "WHITE",
-   "x": false
+   "x": true
   },
   {
    "altText": "Un hombre joven con un traje sucio y roto, sacando los bolsillos de sus pantalones para mostrar que están vacíos y no hay nada que pueda hacer.",
@@ -4443,6 +4533,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "te corto, eres horrendo"
+     ],
      "messages": [
       {
        "position": "BOTTOM",
@@ -4455,7 +4548,7 @@
    "x": true
   },
   {
-   "altText": "Close-up illustration of a jack o’lantern, with jagged, toothy open mouth and narrowed eyes.",
+   "altText": "Close-up illustration of a jack-o’-lantern, with jagged, toothy open mouth and narrowed eyes.",
    "category": [
     "Halloween"
    ],
@@ -4506,6 +4599,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "tu alma"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -4537,7 +4633,9 @@
     },
     {
      "adultContent": false,
-     "decoys": [],
+     "decoys": [
+      "¿Puedes cubrir mi turno?"
+     ],
      "messages": [
       {
        "position": "BOTTOM",
@@ -4567,7 +4665,7 @@
     {
      "adultContent": false,
      "decoys": [
-      "¡¡¡alejarte de mí!!!"
+      "dejarme en paz!!!"
      ],
      "messages": [
       {
@@ -4578,7 +4676,7 @@
     }
    ],
    "textColor": "BLACK",
-   "x": true
+   "x": false
   },
   {
    "altText": "Foto de espaldas de una novia y novio, tomados de la mano, con un sombrero de copa en la mano de él y un ramo en la mano de ella.",
@@ -4610,6 +4708,7 @@
     },
     {
      "adultContent": true,
+     "decoys": [],
      "messages": [
       {
        "position": "TOP",
@@ -4638,6 +4737,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "SUFRIMIENTO HUMANO"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -4647,6 +4749,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "el McRib sigue sin volver"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -4683,7 +4788,7 @@
      ]
     },
     {
-     "adultContent": true,
+     "adultContent": false,
      "decoys": [
       "Últimas Noticias: Apestas"
      ],
@@ -5444,7 +5549,7 @@
    "textColor": "BLACK"
   },
   {
-   "altText": "Child’s crayon drawing  of smiling Santa and angel, a present, a Christmas tree, a snowman, and a dog.",
+   "altText": "Child’s crayon drawing of smiling Santa and angel, a present, a Christmas tree, a snowman, and a dog.",
    "category": [
     "Christmas"
    ],
@@ -5654,7 +5759,7 @@
    "textColor": "WHITE"
   },
   {
-   "altText": "Black night sky lit only by a cluster of large, multi-colored fireworks exploding like flowers.",
+   "altText": "Black night sky lit only by a cluster of large, multicolored fireworks exploding like flowers.",
    "category": [
     "New Year's"
    ],
@@ -5772,7 +5877,7 @@
      ]
     }
    ],
-   "textColor": "BLACK"
+   "textColor": "WHITE"
   },
   {
    "altText": "Jaunty retro illustration of two couples raising their glasses around a table, smiling widely.",
@@ -6056,7 +6161,7 @@
    "x": true
   },
   {
-   "altText": "A cute, smiling smooth-coated dog wearing a headband with gold star dealey-boppers reading “happy new year.”",
+   "altText": "A cute, smiling, smooth-coated dog wearing a headband with gold star dealey-boppers reading “happy new year.”",
    "category": [
     "New Year's"
    ],
@@ -6113,7 +6218,7 @@
    "textColor": "WHITE"
   },
   {
-   "altText": "Woman in a black top with a glass raised, her face and head entirely obscured by a mess  of colorful streamers.",
+   "altText": "Woman in a black top with a glass raised, her face and head entirely obscured by a mess of colorful streamers.",
    "category": [
     "New Year's"
    ],
@@ -6321,7 +6426,8 @@
      ]
     }
    ],
-   "textColor": "BLACK"
+   "textColor": "BLACK",
+   "x": true
   },
   {
    "altText": "Woman in a party hat leaning her arms and chin on a table, crying a single tear looking at a cupcake with one lit candle.",
@@ -6392,7 +6498,7 @@
    "textColor": "BLACK"
   },
   {
-   "altText": "Hand about to place a single key in another, open palmed hand.",
+   "altText": "Hand about to place a single key in another, open-palmed hand.",
    "category": [
     "Birthday"
    ],
@@ -7014,7 +7120,7 @@
      "messages": [
       {
        "position": "TOP",
-       "text": "Quien obtenga más manzanas gana...."
+       "text": "Quien obtenga más manzanas gana..."
       }
      ]
     }
@@ -7053,7 +7159,7 @@
    "textColor": "WHITE"
   },
   {
-   "altText": "Classic plastic smiling jack o’lantern pumpkin bucket, with loose candy in front of it.",
+   "altText": "Classic plastic smiling jack-o’-lantern pumpkin bucket, with loose candy in front of it.",
    "category": [
     "Halloween"
    ],
@@ -7984,7 +8090,7 @@
    "textColor": "WHITE"
   },
   {
-   "altText": "Chaotically-plated Thanksgiving dinner, with turkey, masked potatoes, veggies and sides with gravy sloshed over it.",
+   "altText": "Chaotically-plated Thanksgiving dinner, with turkey, mashed potatoes, veggies and sides with gravy sloshed over it.",
    "category": [
     "Thanksgiving"
    ],
@@ -8089,7 +8195,8 @@
     {
      "adultContent": false,
      "decoys": [
-      "huevo Faberge"
+      "huevo Faberge",
+      "correo"
      ],
      "messages": [
       {
@@ -8200,7 +8307,7 @@
      "messages": [
       {
        "position": "TOP",
-       "text": "¡No puedo casarme contigo! Me mentiste sobre.."
+       "text": "¡No puedo casarme contigo! Me mentiste sobre..."
       }
      ]
     }
@@ -8618,7 +8725,7 @@
      "messages": [
       {
        "position": "BOTTOM",
-       "text": "El nombre del peor dispositivo de tortura creado"
+       "text": "El nombre de un dispositivo de tortura bastante medio pelo"
       }
      ]
     },
@@ -8874,7 +8981,7 @@
    "x": true
   },
   {
-   "altText": "Victorian illustration of men in formal dress speaking to a distressed men in a nightgown half sitting in bed, holding his head.",
+   "altText": "Victorian illustration of men in formal dress speaking to a distressed man in a nightgown half sitting in bed, holding his head.",
    "category": [
     "Get Well"
    ],
@@ -8955,7 +9062,7 @@
    "x": true
   },
   {
-   "altText": "Antique illustration of a man getting an X-ray, with the doctor holding up a plate showing his ribs and dials and wires on the wall.",
+   "altText": "Antique illustration of a man getting an X-ray, with the doctor holding up a plate showing his ribs, and dials and wires on the wall.",
    "category": [
     "Get Well"
    ],
@@ -9332,7 +9439,7 @@
     {
      "adultContent": false,
      "decoys": [
-      "Más allá de la banana: una mirada crítica a los hábitos alimenticios de los primates"
+      "Más allá de la banana"
      ],
      "messages": [
       {
@@ -9463,7 +9570,7 @@
      "messages": [
       {
        "position": "TOP",
-       "text": "El nombre de una banda de rock del geriátrico"
+       "text": "Mi nueva banda se llama..."
       }
      ]
     },
@@ -9497,6 +9604,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "tener un trabajo"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -9565,6 +9675,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "todo"
+     ],
      "messages": [
       {
        "position": "BOTTOM",
@@ -9677,6 +9790,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "¿y? ¿sabes?"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -9705,6 +9821,10 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "Mejor que nada",
+      "Sobras de la zona"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -9733,6 +9853,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "un bodysuit completo"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -9752,6 +9875,9 @@
    "prompts": [
     {
      "adultContent": false,
+     "decoys": [
+      "ahhh no me acuerdo el apellidoo"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -9780,6 +9906,9 @@
    "prompts": [
     {
      "adultContent": false,
+     "decoys": [
+      "empezar Game of Thrones"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -9808,6 +9937,9 @@
    "prompts": [
     {
      "adultContent": false,
+     "decoys": [
+      "un asado navideño"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -9845,6 +9977,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "nougat. mmmm"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -9864,6 +9999,9 @@
    "prompts": [
     {
      "adultContent": false,
+     "decoys": [
+      "Déjame pensarlo un momento"
+     ],
      "messages": [
       {
        "position": "TOP",
@@ -9901,6 +10039,9 @@
     },
     {
      "adultContent": false,
+     "decoys": [
+      "Gary, Indiana"
+     ],
      "messages": [
       {
        "position": "BOTTOM",
@@ -10020,7 +10161,7 @@
    "textColor": "BLACK"
   },
   {
-   "altText": "Etching of a young Victorian woman, seated intently reading a letter she’s holding up as a classical nude statue looks on.",
+   "altText": "Etching of a young Victorian woman, seated, intently reading a letter she’s holding up as a classical nude statue looks on.",
    "category": [
     "Valentine's Day"
    ],
@@ -10159,7 +10300,7 @@
     }
    ],
    "textColor": "BLACK",
-   "x": true
+   "x": false
   },
   {
    "altText": "Dibujo caricaturesco de una mujer angustiada reposando sobre su mano, abriendo una caja con forma de corazón llena de golosinas con forma de sus preocupaciones.",
@@ -10880,6 +11021,5302 @@
     }
    ],
    "textColor": "BLACK"
+  },
+  {
+   "altText": "Serious woman in a white “clean suit” and gloves holding a heavy-duty metal briefcase with “0451” stenciled on it.",
+   "category": [
+    "Crime"
+   ],
+   "id": "116680",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "los platos buenos"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Encontramos tus huellas dactilares en..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡ATRAPADO!"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Eres un sospechoso en el caso de..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "A serious-looking bald older man in a suit, holding up his FBI Special Agent identification.",
+   "category": [
+    "Crime"
+   ],
+   "id": "117720",
+   "prompts": [
+    {
+     "adultContent": true,
+     "decoys": [
+      "ser demasiado sexy"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Te buscamos de la FBI por…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Tu nueva identidad por protección a testigos:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Buenas tardes. Soy el Agente Especial:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Descripción del sospechoso:"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "A group of 1940s mobsters in suits, including an older woman brandishing and rolling pin, and the others brandishing guns.",
+   "category": [
+    "Crime"
+   ],
+   "id": "117721",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "llévame al aeropuerto"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Un favor que necesito de ustedes:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Tony. Todos nos llamamos Tony."
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Bienvenido al equipo. Tu nuevo nombre de mafioso es:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Manejamos TODO en esta ciudad, incluso..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK",
+   "x": true
+  },
+  {
+   "altText": "Moody black-and-white photo of detective holding his gun, lit from outside the window as he peeks through the blinds.",
+   "category": [
+    "Crime"
+   ],
+   "id": "118039",
+   "prompts": [
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "Bueno, muñeca..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "te agrado y te parezco genial"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "Solo tengo una pregunta para ti..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "Hemos estado observándote. Sabemos de..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Hands of a man in a suit stacking up coins on top of paper bills, with more coins in the other hand.",
+   "category": [
+    "Crime"
+   ],
+   "id": "118040",
+   "prompts": [
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡PAGA! Me debes por…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "¿Has oído hablar de Blockbuster?",
+      "vender Herbalife"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Te meto en mi próximo plan:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Última advertencia. Págame lo que debes o…"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Pop art painting of a grinning blonde woman with tiny red devil horns, wearing a strapless top and a red cape with pointed collar.",
+   "category": [
+    "The Devil"
+   ],
+   "id": "118535",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "la espera de un estornudo",
+      "el asiento del medio"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Muajaja, disfruta de UNA ETERNIDAD en…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "los magos que revelan su secreto"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Hay un círculo del infierno reservado para…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "toser con la boca abierta"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Declaro oficialmente un 8vo pecado capital..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "el scroll infinito"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Buenas. Solo escribo para tomar el crédito por..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK",
+   "x": true
+  },
+  {
+   "altText": "Cartoony, square-headed Devil with tiny horns, fangs and scruffy goatee, frowning slightly on a flame background.",
+   "category": [
+    "The Devil"
+   ],
+   "id": "118537",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "una trampa de turistas",
+      "un lugar repleto de frikis",
+      "un lugar que pide a gritos que lo pinten"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡NO VAYAN al 9no círculo! Es..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "zapatos para dedos"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Un objeto en la guarida de Satanás:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "ir de mochilero por Europa"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Ser Satanás no es gratificante. Me gustaría..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE",
+   "x": true
+  },
+  {
+   "altText": "Animal Costumes - Monkey, Panda and Sloth Heads with Bright Business Suits",
+   "category": [
+    "Animal Costumes"
+   ],
+   "id": "118617",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Mono Panda y... ¿quizá el perezoso?"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Bienvenido al bufete de abogados de..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "asustar niños"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Felicidades por tu nuevo empleo..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Para nuestro próximo truco de magia vamos a..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Animal Costumes - Chipmunk Costume With Big Eyes and Arms Crossed Over Chest",
+   "category": [
+    "Animal Costumes"
+   ],
+   "id": "119775",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Papá"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Me sorprende enterarme que eres mi..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "nada"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Este gesto de mano quiere decir..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "A man in a suit and tie facing the viewer and yelling, both fists shattering glass in front of him.",
+   "category": [
+    "I'M TRAPPED IN THIS CARD!"
+   ],
+   "id": "121632",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "¡limpieza dental de rutina!"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡SÁQUENME DE AQUÍ! NO VOY A LLEGAR A MI..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡NO PUEDEN MANTENERME AQUÍ! SOY ESENCIAL PARA..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "A confused woman in a pencil skirt seemingly floating, with her back pressed against a room’s ceiling and her feet on the wall.",
+   "category": [
+    "I'M TRAPPED IN THIS CARD!"
+   ],
+   "id": "121635",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "estar en Jugando con Fuego"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "¡NOOOO! AHORA NUNCA VOY A..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "bloquearlo en Facebook"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "No debería haber hecho enojar a ese mago al..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "A diverse group of annoyed-looking people tied together by rope encircling them.",
+   "category": [
+    "I'M TRAPPED IN THIS CARD!"
+   ],
+   "id": "121636",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Mariska Hargitay"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Para liberarnos, por favor recita las palabras mágicas..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Nuestro mensaje para el mundo exterior:"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Middle-aged businessman in a suit, sitting with knees drawn up looking dejected, lit by a spotlight.",
+   "category": [
+    "I'M TRAPPED IN THIS CARD!"
+   ],
+   "id": "121637",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "te debo una"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Hagamos un trato. Libérame y yo..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Estuve aquí por tanto tiempo que apenas recuerdo..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "A woman with bright red hair in a long gown walking up palace steps, looking back at her fallen heeled shoe.",
+   "category": [
+    "Fairy Tales"
+   ],
+   "id": "121948",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Un cuatro"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Debo irme! Al llegar las doce, me convierto en..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡ESPERA! DEJASTE TU..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "A magical-looking, iron-banded wooden door by itself on a stone dias in the woods, draped in green vines.",
+   "category": [
+    "Fairy Tales"
+   ],
+   "id": "121949",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Dueños de tarjetas de crédito platino",
+      "5 segundos. ¡apúrate!"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Esta puerta solo se abre por..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "¡ofertas relámpago! ¡Me quiero llevar TODO!"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Detrás de esta puerta, se encuentra el verdadero deseo de tu corazón..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "a través de un armario en IKEA"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Cómo entrar al bosque mágico:"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "1890s illustration of Little Red Riding Hood pointing at the open-mouthed wolf in her grandma’s bed and her glasses and cap.",
+   "category": [
+    "Fairy Tales"
+   ],
+   "id": "121950",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "haciendo... tu cena"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡YO SOY tu abuela! Puedo probarlo..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "que tu outfit es fantástico"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡No voy a comerte! Solo quería decir..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "por mover esta cama yo sola"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¿Por qué tienes los bíceps tan grandes, abuelita?"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Un número 4 con extra salsa chili"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Lo que quería la abuela que Caperucita trajera:"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Simple illustration of a smiling princess in a castle tower, long braid out the window, as a smiling knight brings flowers.",
+   "category": [
+    "Fairy Tales"
+   ],
+   "id": "121951",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Más que nada jugando Wii Sports"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Encerrada, Rapunzel pasó sus días…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Tus objetos de valor. Esto es un robo."
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Rapunzel, Rapunzel, deja caer..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "contraer envenenamiento solar"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Lo primero que haré fuera de la torre:"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Photo from the side of a thick old book with yellowed pages open on a table.",
+   "category": [
+    "Fairy Tales"
+   ],
+   "id": "121952",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Rol que ella juega en el sistema feudal"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "La historia de hoy: La princesa y el…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Había una vez, que..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Photo of a woman in a black cloak and crown, her finger over her lips to shush, an apple in her other hand, among icy trees.",
+   "category": [
+    "Fairy Tales"
+   ],
+   "id": "121953",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Morir en algún momento"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Esta manzana te maldice a..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Mi primer acto como reina malvada:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "control remoto universal"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Calla, niña. Ve y busca mi..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Bug-eyed frog in a paper crown with a wide, downturned mouth, sitting inside a paper kissing booth with hearts on it.",
+   "category": [
+    "Fairy Tales"
+   ],
+   "id": "121954",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Una rana más confiada"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Un beso de amor verdadero, y él se transforma en..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "nada fuera de lo ordinario, la verdad"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Antes de ser rana era..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "A woman in a classic Snow White gown and red lipstick lying with eyes closed on a platform, a young prince bending over her.",
+   "category": [
+    "Fairy Tales"
+   ],
+   "id": "121955",
+   "prompts": [
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "La mayor red flag del Príncipe Encantador"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "la contraseña del wifi"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Tienes que despertar! Necesito…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "seis alarmas de celular puestas con minutos de diferencia"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Tristemente, la princesa solo puede despertar con…"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "A teen girl with her hoodie hood pulled up, hunched over and typing intently on a laptop.",
+   "category": [
+    "Crime"
+   ],
+   "id": "121956",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Cuenta de Pinterest"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Es tarde. Ya tomé control de tu..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "tus sélfis sin editar"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡HACKEADO! Te voy a chantajear con…"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Cartoon of a goofy, cheerful burglar with a black mask over his eyes, sneaking away with a big lumpy sack over one shoulder.",
+   "category": [
+    "Crime"
+   ],
+   "id": "121958",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "un error honesto",
+      "Franky Cuatro Dedos",
+      "¡yo! quiero el crédito"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Y si los polis preguntan, diles que fue..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "30 cajas de mentitas"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Tengo el botín! No es dinero..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Black-gloved hand reaching for a pile of jewels on a fancy table in a house at night.",
+   "category": [
+    "Crime"
+   ],
+   "id": "121959",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "ADN"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Dejé mi tarjeta de visita insignia:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "una chaqueta liviana de otoño",
+      "diversión",
+      "una variedad de quesos"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Voy a empeñar estas joyas por..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "1960s painting of two angry mobsters pointing guns at a startled young woman and man protectively holding a bag of something.",
+   "category": [
+    "Crime"
+   ],
+   "id": "121960",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "bolsas de plástico abolladas"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Manos arriba! Entrega esa bolsa de…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "gente apurada, a decir verdad",
+      "bisexuales",
+      "una manga de amargados"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡No pueden robarnos! Somos..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK",
+   "x": true
+  },
+  {
+   "altText": "A dark warehouse hallway with security cameras, door with keypad lock, and criss-crossing red laser beams.",
+   "category": [
+    "Crime"
+   ],
+   "id": "121964",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "La edición especial de 2-discos de 2001 de Shrek"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "Esta bóveda contiene mi posesión más preciada..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "¡La Torre Eiffel! Nunca fui."
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "Una vez que tengas todo, búscame en..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "no sé no pensé que llegarías tan lejos"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "Esquiva los láseres, derriba a los guardias, y luego..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Cartoon of a burglar in a mask and striped shirt, sneaking into a room with a flashlight and a large sack.",
+   "category": [
+    "Crime"
+   ],
+   "id": "121965",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "comenzar una nueva vida en tu ropero"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "No te levantes, solo vengo a…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "¿Dónde conseguiste esa alfombra?"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Estoy dentro de la casa. Y tengo solo una pregunta:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "una bolsa de pelusas. No la necesito."
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Relájate, soy un ladrón inverso. Toma esto..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Retro cartoon smiling Devil with angry eyebrows, pointy goatee and mustache, holding a pitchfork in a purple-gloved hand.",
+   "category": [
+    "The Devil"
+   ],
+   "id": "122255",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "sobras"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Para la cena de hoy en el infierno, tenemos..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Tengo que sacar mi ropa del tender",
+      "¿has escuchado algo de Geese?"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Voy a llevarte al infierno. Pero antes..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "los suburbios",
+      "Hoboken",
+      "tu cuerpo"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Me mudé del Infierno. Ahora vivo en..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK",
+   "x": true
+  },
+  {
+   "altText": "Photo of a smiling businessman with prosthetic devil horns, holding a bourbon and writing on a contract.",
+   "category": [
+    "The Devil"
+   ],
+   "id": "122256",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Masked Singer",
+      "modelo de fotos stock"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Firma aquí, y serás el próximo..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Oficial de Tortura Mayor"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Cambiaré mi título de Príncipe de las Tinieblas a..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "20 dólares",
+      "un poema acróstico sobre nuestra amistad"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Véndeme tu alma, y te daré..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE",
+   "x": true
+  },
+  {
+   "altText": "Manicured hands with long nails holding up a Magic 8 Ball toy.",
+   "category": [
+    "Your Fortune"
+   ],
+   "id": "122327",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Totalmente posible",
+      "No puede descartarse",
+      "Algo para pensar",
+      "Esa es la pregunta"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Una respuesta de bola mágica para todo:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Las señales dicen “sí” a..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Photo of a fortune cookie, with a blank white fortune paper sticking out.",
+   "category": [
+    "Your Fortune"
+   ],
+   "id": "122328",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Policías. Sal con tus manos en alto."
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Te encontrarás pronto rodeado de..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "compran mi e-book"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Las cosas buenas llevan a quienes…"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Green-tinted photo of an elderly woman dressed as a fortune teller, hands to her temples, staring at a glowing orb.",
+   "category": [
+    "Your Fortune"
+   ],
+   "id": "122329",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "una foto con tinta invisible"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "Un admirador secreto te enviará pronto..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "sacar cobre de las paredes"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "Veo riquezas en tu futuro. Riquezas de..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Magnifying glass and ruler resting on a palm reading diagram of a hand carefully labeled in Chinese.",
+   "category": [
+    "Your Fortune"
+   ],
+   "id": "122331",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "fanáticos del Nu-Metal"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Esta línea indica que tus hijos serán..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "molestar a todos en tu alrededor"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Ah, así que tienes un talento oculto para..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "darme una propina del 100%"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Veo que estás destinado a…"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Cartoon illustrations of the 12 zodiac signs.",
+   "category": [
+    "Your Fortune"
+   ],
+   "id": "122332",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "comprar un zoológico"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "En mercurio retrógrado, evita…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "las personas"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Tu signo astral es incompatible con…"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK",
+   "x": true
+  },
+  {
+   "altText": "Photo of a proud man in pirate costume with long curly wig, mustache and eyepatch, a small green parrot on his shoulder.",
+   "category": [
+    "Pirates"
+   ],
+   "id": "122333",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "haciendo patinaje artístico"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¿Quieres saber cómo perdí mi ojo?"
+      }
+     ]
+    },
+    {
+     "adultContent": true,
+     "decoys": [
+      "Limonada. Llevo 10 años sobrio."
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Yo jo jo, y una botella de…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Un título formal"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡CAW! Polly quiere…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "¡Que también es Frank! ¿No es curioso?"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Soy el capitán Frank, y este es mi compañero..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Oil painting of a three-masted sailing ship with men climbing the rigging, sun breaking through clouds behind it.",
+   "category": [
+    "Pirates"
+   ],
+   "id": "122334",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "¿el baño?",
+      "¿La fiesta de Jésica?"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Arrr, estamos perdidos! Para dónde es..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "marrón grandota. Soy malo con los nombres."
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "No hay mejor nave en los mares que la..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Ya no está. No importa."
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡CAPITÁN! ¡MIRE!"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Dramatic photo of a skeleton hand clutching at a pile of various treasures: gold coins, jewelry and pearls.",
+   "category": [
+    "Pirates"
+   ],
+   "id": "122335",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Criptomonedas"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¿En qué vas a gastar tu parte?"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Propiedades intelectuales de Disney"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Lo encontramos! El tesoro perdido de…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Un anillo de plástico que hace que tu dedo se ponga verde"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Aquí tienes tu parte del tesoro, camarada:"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Illustration of enormous purple tentacles reaching out of the sea and wrapping around a sailing ship, tearing the sail.",
+   "category": [
+    "Pirates"
+   ],
+   "id": "122337",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "sangre"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡No entren en pánico! Lo que quiere la bestia es..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Un corazón de oro"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "El kraken tiene 1.000 ojos, 30 tentáculos y..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Las telenovelas matutinas"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "La única debilidad del kraken:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Por allí va! Es..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Weathered pirate map showing a ship on a dotted line sailing past a skull-and-crossbones island to an “X” with a chest.",
+   "category": [
+    "Pirates"
+   ],
+   "id": "122341",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "protector labial"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "X marca el lugar donde puse mi..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "allí",
+      "Canadá"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Ahoy, tripulantes! Vamos a zarpar hacia..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Illustration of a desperate-looking man about to walk the plank, surrounded by pirates, pointing sharply at them and speaking.",
+   "category": [
+    "Pirates"
+   ],
+   "id": "122342",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Diviértete y sé tú mismo :)"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Rompiste la regla pirata más sagrada:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "¡tu política de sombreros redondos!"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Este es un motín! Estamos cansados de..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Three men in Musketeer or pirate wear with tall boots, large hats and capes with cutlasses raised vertically in front of them.",
+   "category": [
+    "Pirates"
+   ],
+   "id": "122345",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "bueno, de una"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Así que, buscas unirte a nuestra tripulación, ¿eh?"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Nada de polleras más cortas que las puntas de tus dedos."
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "El código pirata dice:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "esta bicicleta compartida"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Lo hicimos, compañeros! Hemos tomado control de..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Smiling bulky man in a pink tutu, tiara and fairy wings holding a star wand, in midair over a sunset sky.",
+   "category": [
+    "Fairy Tales"
+   ],
+   "id": "122349",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "un diente aún peor"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Lo que esta hada de los dientes deja debajo de las almohadas:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "de los Salames",
+      "Tío Distanciado",
+      "de las Licencias para Conducir"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¿Hada de los Dientes? Nah, soy tu Hada…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "multas de estacionamiento. Conozco un sujeto."
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Aquí tu Padrino Mágico. Puedo ayudarte con..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Bearded professorial man with wide eyes holding up a pocket watch by the chain, with swirling hypnosis lines behind him.",
+   "category": [
+    "Magic"
+   ],
+   "id": "122351",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "más chill"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Cuando chasquee los dedos, te volverás…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Mi esposa"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Despertarás cuando oigas la frase:"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Drawing of a man in a suit standing onstage in an open box, as broken chains and ropes fall away from him and the box.",
+   "category": [
+    "Magic"
+   ],
+   "id": "122353",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "mis gritos de ayuda",
+      "dinamita",
+      "una llave que tenía"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Ta-da! Escapé usando solo…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "David Copperfield (no el famoso)"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Vean las increíbles hazañas del Gran…"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Stage magician in a top hat holding a magic wand pointed at an open box, while an assistant in feathery showgirl gear smiles.",
+   "category": [
+    "Magic"
+   ],
+   "id": "122354",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "una fanática de Weezer"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Para mi último truco, convertiré a esta mujer en..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "opiniones de la monogamia"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Un mago nunca revela sus secretos, o sus..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Gloved white hand of a magician in the middle of lifting a red cloth hiding the contents of a table.",
+   "category": [
+    "Magic"
+   ],
+   "id": "122355",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "está enojado"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Abracadabra! Ahora, el conejo..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "películas con perros protagonistas"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Algo que me gustaría hacer desaparecer"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Black-and-white photo of woman in long white gloves and strong lipstick holding up a vial and a bowl with smoke rising from it.",
+   "category": [
+    "Magic"
+   ],
+   "id": "122356",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Descubrirás que eres alérgico a los elíxires",
+      "darás inicio a la fiesta"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Una gota de este elixir, y tú…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "el veneno en mi otra mano",
+      "la calentura",
+      "ser medio raro frente a la gente"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Tengo en mi mano la cura para…"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Weathered old leather-bound black book with a 3D snake-like orange eye on the cover, gold snakes coiled around it.",
+   "category": [
+    "Magic"
+   ],
+   "id": "122357",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Récords Mundiales",
+      "Juegos de palabras"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Oh, no! Es el Antiguo Libro de…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Veo, veo, con mi ojito..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Amigos brujos",
+      "pan de maíz"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Grimorio capítulo 4: Hacer…"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Replica of King Tut’s sarcophagus, gold figure of a young man in a crown with arms over his chest holding a flail and crook.",
+   "category": [
+    "Last Will & Testament"
+   ],
+   "id": "122358",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Lávate las manos"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Paso 1 de la momificación:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Globos de Oro"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Rayos, este sarcófago está repleto únicamente de…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "artefactos egipcios robados",
+      "problemas sociales"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Te dejo de herencia mi preciada colección de…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "pretzels por si a mi espíritu le agarra hambre"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Insisto que me entierren con…"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK",
+   "x": true
+  },
+  {
+   "altText": "Photo from behind of an older man in a king costume, one arm outstretched with his hand resting on the hilt of a sword.",
+   "category": [
+    "Last Will & Testament"
+   ],
+   "id": "122359",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "su suerte. púdranse chicos."
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Es oficial. Dejo mi reino a..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "abrigo esponjosito",
+      "Muñeco Bebé de la Princesa Diana"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Mi descendiente mayor heredará el…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "un picnic familiar",
+      "un cementerio"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Quiero que esparzan mis cenizas por…"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE",
+   "x": true
+  },
+  {
+   "altText": "1880s color illustration of a red-roofed, white German castle on a small bluff over a picturesque river.",
+   "category": [
+    "Last Will & Testament"
+   ],
+   "id": "122360",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "mi Play 5"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "No toquen NADA en mi castillo. Especialmente..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "En mi palacio, se esconde una sala secreta para..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE",
+   "x": true
+  },
+  {
+   "altText": "Person in a fancy yellowish Bigfoot costume, sitting in an office chair with one finger over a laptop they’re holding.",
+   "category": [
+    "Last Will & Testament"
+   ],
+   "id": "122361",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Mi traje de coleccionista de Sasquatch",
+      "Una vida de deudas"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Y al amor de mi vida le dejo…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "dejaría 10 mil dólares al fondo de Justicia Por Pie Grande",
+      "escribiría bien “testamento”"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Este testamento es FALSO! El abu jamás…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Una colección de fotos borrosas",
+      "Una cueva vacacional en Italia",
+      "un cepillo de pelo gigante"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Lo que Pie Grande le deja a sus herederos"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK",
+   "x": true
+  },
+  {
+   "altText": "Pulp art drawing of a bony white zombie hand reaching up from a crack in the ground.",
+   "category": [
+    "Last Will & Testament"
+   ],
+   "id": "122362",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "jajaj imposibleeee"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡ESPEREN! Quiero cambiar mis últimas palabras a..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "usado como decoración aterradora de Halloween",
+      "alimentado a los leones del zoológico",
+      "un añadido para yogur helado"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡No me entierren! Quiero ser…"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE",
+   "x": true
+  },
+  {
+   "altText": "A woman in a long white dress on a cliff as waves crash against it, looking out to sea at a two-masted sailing ship.",
+   "category": [
+    "Pirates"
+   ],
+   "id": "122365",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Wal-Mart"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Oh, Señor, cuándo volverá mis esposo de:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "la manteca correcta"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Espera mi regreso! Prometo volver con..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Photo of a dapper pirate leveling his flintlock pistol at something unseen, squinting to aim.",
+   "category": [
+    "Pirates"
+   ],
+   "id": "122369",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "esa linda cafetería que acaba de abrir"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Alto! El tesoro se encuentra escondido en…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "chocar los cinco con demasiada fuerza"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "En tierra firme, me buscaban por el crimen de:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "pedirtelo de nuevo cortésmente"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Dame el oro o tendré qué..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Photo of a burglar in all black with gloves and balaclava stealing the Mona Lisa while looking over one shoulder.",
+   "category": [
+    "Crime"
+   ],
+   "id": "122372",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "no estaban ahí",
+      "Eran mimos"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Evadir los guardias fue fácil…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Hamburguesería artesanal",
+      "épica de ciencia ficción",
+      "Campaña de los Óscar"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Tengo que robar esto para financiar mi..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Drawing of a man in formal butler suit with a towel over one arm, holding out a platter of roast meat to a seated man.",
+   "category": [
+    "Dinner Party"
+   ],
+   "id": "122580",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Fideos con manteca"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Esta es una vieja receta familiar que llamo..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "premio de la estantería de premios",
+      "un vaso de pavo"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Un buen anfitrión siempre le ofrece a sus invitados…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "lo que sea que haya en esto"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Espero que no seas alérgico a…"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "A woman in her kitchen with her hand over her mouth in shock while holding a frying pan full of sizable flames.",
+   "category": [
+    "Dinner Party"
+   ],
+   "id": "122581",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "el fuego",
+      "nitroglicerina"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Rayos! Sabía que había puesto demasiado…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "la noche. supongo que tendrán que irse, chicos"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Oh no! Arruiné…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "nos morimos de hambre",
+      "nos besamos"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "La cena está ARRUINADA :( Mejor..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Two smiling, extremely 1970s couples standing in a living room with drinks, food and taper candles.",
+   "category": [
+    "Dinner Party"
+   ],
+   "id": "122582",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "la compañía fea"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Tendremos compañía, escondan…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "una presentación de PowerPoint",
+      "jurar a la bandera"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Ahora que terminamos de comer, es hora de..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "1940s illustration of a blonde woman in an apron holding up a stick of butter and smiling as butter drips from her mouth.",
+   "category": [
+    "Dinner Party"
+   ],
+   "id": "122583",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "humectar la piel"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Si estás apurada, puedes usar manteca para…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "PedidosYa",
+      "petróleo crudo",
+      "amarillo"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¿Sin manteca? Pues usa…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "colesterol alto"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Mmm! Sabe a..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "A diverse group of happy people around a long outdoor table on a sunny day, cheersing their glasses and smiling.",
+   "category": [
+    "Dinner Party"
+   ],
+   "id": "122584",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Modelos de fotos stock",
+      "Vengarse"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Mi libro de cocina se llama: Cocinar para…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "comida",
+      "microplásticos"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Qué sabor! Será que siento un toque de…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "100 mil dólares",
+      "un laxante"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Podría alguien por favor pasarme..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "19th-century engraving of a woman in folk dress using a rolling pin in a crowded cottage kitchen with a large basket of herbs.",
+   "category": [
+    "Dinner Party"
+   ],
+   "id": "122585",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Bocaditos sabor pizza"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Señorita, le preparé su plato favorito:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "asbesto",
+      "tiza"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "No nos quedaba harina, señora, así que usé..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Photo through open door of 5 party guests on a front porch, looking expectant, holding wrapped gifts and a bottle of wine.",
+   "category": [
+    "Dinner Party"
+   ],
+   "id": "122586",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "estos extraños"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "No sabíamos qué traer, así que trajimos..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "ponganse de pie para entonar el himno nacional"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "Antes de entrar, por favor..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "1960s photo of snazzily dressed men and women with beers around an upright piano one man is playing, in a casual room.",
+   "category": [
+    "Dinner Party"
+   ],
+   "id": "122587",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "número de ruta",
+      "fluido salival"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Formemos una ronda y compartamos nuestro…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "NENE MALO"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Es hora de una canción..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE",
+   "x": true
+  },
+  {
+   "altText": "Small bald male doll with realistic adult features seated at a table with a single burger patty and reaching for the knife.",
+   "category": [
+    "Dinner Party"
+   ],
+   "id": "122588",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "¿qué te importa? tú ven y ya"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Estás invitado: Una cena por parte de…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "carne no identificable"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Cariño, apenas has mordido tu..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "un invento de tu imaginación"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Gracias por venir. Es solitario ser..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "1950s photo of a counter full of baked sweets, an open window with a cooling pie, and wide-eyed boy peeking in over the sill.",
+   "category": [
+    "Dinner Party"
+   ],
+   "id": "122589",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "mi hermano pequeño"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Te cambio un pastel por..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Mmm! Ojalá tuviera..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Photo of rear view of four cowboys on their horses charging down a wide Wild West town street.",
+   "category": [
+    "The Wild West"
+   ],
+   "id": "122590",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "el Taco Bell bueno",
+      "esa nube con forma de perro",
+      "la exhibición de muestras de Dior"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Solo estamos de paso camino a..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Por estos pagos nos llaman..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Photo of a cowboy in a wide stance with hands over twin holsters, after walking through swinging doors of a saloon.",
+   "category": [
+    "The Wild West"
+   ],
+   "id": "122591",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Libras",
+      "Restaurantes familiares",
+      "opiniones distintas"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Este lugar no es lo suficientemente grande para dos…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "pueda abrir este frasco"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡QUE NADIE SE MUEVA! Estoy buscando al forajido que..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Stylized drawing of a smiling cowgirl in hat and fitted Western shirt, holding a coiled lasso with other hand on her hip.",
+   "category": [
+    "The Wild West"
+   ],
+   "id": "122592",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Cangreburgers",
+      "vacas decorativas"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Vean como nos atrapo un par de…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "pistear en el estacionamiento"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Arriba! Vamos a..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "AHHHWIIII"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Ya no decimos más “yija”, decimos..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Etching of main street of a Wild West town, with wood boardwalks, American flag, and covered wagons.",
+   "category": [
+    "The Wild West"
+   ],
+   "id": "122593",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "una regla para cantar ir primero",
+      "un toro mecánico"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "En 1849, los colonizadores establecieron…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "una casa internacional SOLO para panqueques"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Se dice por las calles que están construyendo…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "agua potable"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Los pueblos del viejo oeste lo tienen todo!  Menos..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Color photo of a saloon brawl, with one man on the floor as cowboys and saloon ladies wield chairs at each other.",
+   "category": [
+    "The Wild West"
+   ],
+   "id": "122594",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "algo de hace 71 años"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Pensar que esta pelea comenzó por…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Nadie está usando posavasos"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Sheriff! ¡Venga, rápido!"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "¿Puede ser Pepsi?"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Las tres palabras que comenzaron esta pelea:"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Worn Old West wanted posted nailed to wood, of a clean-cut mustachioed man, with text: “wanted, reward $5000, dead or alive.”",
+   "category": [
+    "The Wild West"
+   ],
+   "id": "122595",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Afeitado"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Es el infame forajido Billy el…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "mostrar las piernas",
+      "grisines ilimitados"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Además de la recompensa en dinero, ofrecemos..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Photo of a saloon table with beer and shot, with a woman in Old West can-can dancer attire with feathers looking away sadly.",
+   "category": [
+    "The Wild West"
+   ],
+   "id": "122596",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Quitaron el menú barato de McDonalds",
+      "murieron todos"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "El pueblo no es el mismo desde que..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "ingeniero de software"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "El peor trabajo en el Viejo Oeste:"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE",
+   "x": true
+  },
+  {
+   "altText": "Ink illustration of a young prospector walking along with a gold pan and a shovel and pickaxe over his shoulder.",
+   "category": [
+    "The Wild West"
+   ],
+   "id": "122597",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "turistas molestos",
+      "piedras, más que nada"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Esas montañitas de por allá están repletas de…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "una almohada que no se hunde",
+      "yo <3"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Encontré algo más preciado que el oro!"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "enterrarlo en un lugar seguro"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¿Qué haré con ese oro que desenterré?"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Photo of a serious man with his upper face totally obscured by an enormous stack of straw hats, at least 20.",
+   "category": [
+    "The Wild West"
+   ],
+   "id": "122598",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "nombres burlones cuando no estoy"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "A mí me dicen..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "un presupuesto ilimitado para sombreros"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Un vaquero solo necesita una cosa..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Man in flat cap and suspenders carrying a large suitcase, walking away from a circus tent and midway.",
+   "category": [
+    "The Circus"
+   ],
+   "id": "122599",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "individuos para hacer bulto",
+      "adolescentes fugados"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "ESTAMOS CONTRATANDO: TALENTOSOS..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "entrevista de televisión local sobre el circo",
+      "zapatos de tamaño normal"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Hasta nunca, circo! Hola..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Black-and-white photo of a circus strongman raising a barbell, with much smaller man in matching leotard hanging off one end.",
+   "category": [
+    "The Circus"
+   ],
+   "id": "122600",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "su autoestima",
+      "este rollo de monedas"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Vengan, vengan todos! Vean como estos fortachones levantan..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "tímido"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Yo, Viktor. Él..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Photo of a vintage in white with a black-edged ruff and pointed hat, white makeup with one black tear and high, arched brow.",
+   "category": [
+    "The Circus"
+   ],
+   "id": "122601",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Segundos empleos"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Me gradué del Colegio de Payasos con un título en…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "un peor globo"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Así que, ¿te parece un globo con forma de animal? Puedo hacer..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Top of a fancy double-pointed circus tent in blue and yellow stripes, with large red “Circo” sign above it.",
+   "category": [
+    "The Circus"
+   ],
+   "id": "122602",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "JOHN CENAAAAAA",
+      "chico que pudimos conseguir a último minuto"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "El director de circo esta noche es el único, el inigualable..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "domar ardillas",
+      "lamer espadas"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Un acto de circo bastante decepcionante"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "las entradas demasiado caras"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Bienvenidos al maravilloso mundo de..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Antique illustration of a crowded opera theater with many box seats, with a costumed trapeze artist in mid-flight.",
+   "category": [
+    "The Circus"
+   ],
+   "id": "122603",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "llamado de atención",
+      "leotardo"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Contemplen! Un mortal y temerario…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "sigo con miedo a las alturas",
+      "estoy más sexy ultimamente"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡MÍRENME AHORA! YO..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "desperdicio de dinero"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Entren y observen el ASOMBROSO..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "King Tutankamun’s death mask, an elaborate gold head and shoulders of a handsome young man with a placid look, inlaid with gems.",
+   "category": [
+    "Ancient Egypt"
+   ],
+   "id": "122604",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Borradores de TikTok"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Un increíble hallazgo! Del Rey Tut, sus…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "tu mamá"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Quiero que mi tumba se construya con la forma de..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Yellowish limestone with vertical rows of ancient Egyptian hieroglyphs, a few cracks running through.",
+   "category": [
+    "Ancient Egypt"
+   ],
+   "id": "122605",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "que puedas leer jeroglíficos"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Cuidado! Es una maldición que hace..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "¡NOSOTROS! ¡SOMOS! ¡GRANJEROS!"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Los arqueólogos solo pudieron decifrar tres palabras:"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Photo of Giza showing the large pyramids of Khufu and Khafre, with three camels in the foreground in embroidered saddles.",
+   "category": [
+    "Ancient Egypt"
+   ],
+   "id": "122606",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "el compositor prolífico John Williams"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Construimos una estructura gigante para honrar a…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "esposos",
+      "chismes de los buenos",
+      "¡este camello defectuoso que me vendiste!"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Crucé el pesado desierto para cambiar…"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Illustrated Ancient Egyptian social pyramid: Pharaoh, priests and officials, soldiers, merchants, and peasants at the bottom.",
+   "category": [
+    "Ancient Egypt"
+   ],
+   "id": "122607",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "los podcasters"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Debajo de los campesinos, la clase más baja es..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Puedes subir a un rango más alto..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Painting of a seated black cat in an ancient Egyptian-style wide beaded collar and gold-outlined eyes, with a blue halo.",
+   "category": [
+    "Ancient Egypt"
+   ],
+   "id": "122608",
+   "prompts": [
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "No adoramos a los gatos, adoramos..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "El Señor Bigotes"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Inclínate ante…"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Large group of people in bunny masks and formal wear seated in a theater, smiling and applauding.",
+   "category": [
+    "Join Our Cult"
+   ],
+   "id": "122609",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Chantaje. Eres nuestro."
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Bienvenido a la Sociedad de..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "aprender la coreografía"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Todos los nuevos miembros DEBEN…"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "A white half-face mask on black fabric with a string of white pearls looped through the eye opening.",
+   "category": [
+    "Join Our Cult"
+   ],
+   "id": "122610",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "mi nueva idea de restaurante"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Te falta fe en…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Una mejor fiesta, esta apesta"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Asciende con nosotros a…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "nuestra lista de correo"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Has sido elegido para unirte a..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE",
+   "x": true
+  },
+  {
+   "altText": "Vintage photo of a couple dressed in very homemade costumes with pink clothing and papier-mâché elephant heads.",
+   "category": [
+    "Join Our Cult"
+   ],
+   "id": "122611",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Pasar el rato"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Somos los elegidos. ¿Nuestra misión?"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "El mundo exterior quiere destruir…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Festival de Cine Sundance"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "En secreto manejamos el..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK",
+   "x": true
+  },
+  {
+   "altText": "Man in rough brown monk’s robes, hood up, looking down at an open book with a very serious expression.",
+   "category": [
+    "Join Our Cult"
+   ],
+   "id": "122613",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Dios Jr."
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Nuestro Líder se comunica directamente con…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "buen lugar para estacionar"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Para unirte, debes sacrificar tu…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "La hermandad del pantalón viajero"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Ahora procederé a leer de nuestras escrituras sagradas:"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE",
+   "x": true
+  },
+  {
+   "altText": "Realistic engraved portrait of the head of a very nice horse with soulful eyes, a white blaze and pricked-up ears.",
+   "category": [
+    "Horse News"
+   ],
+   "id": "122614",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Corre, idiota"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Detesto “¡Arre!”. Me gustaría escuchar..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Pascuas, pero no Navidad",
+      "la eventual rebelión"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Cada año, los caballos celebran…"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "A man in a pinstripe business suit in a semi-realistic rubber horse mask with an open mouth and wide eyes.",
+   "category": [
+    "Horse News"
+   ],
+   "id": "122615",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Relinches Horrendos"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¿Sabes qué significa RRHH?"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Con el que he tenido una cita",
+      "Emperador",
+      "en ir a la escuela de negocios"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Felicidades por convertirte en el primer caballo…"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Group of horses running through a wide, beautiful green field, with a brilliant rainbow behind them.",
+   "category": [
+    "Horse News"
+   ],
+   "id": "122616",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "sentarse en sillas",
+      "conseguir un papel en un Western"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Los caballos sueñan con..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "La vida es como un caballo..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Photo of a white horse in front of a barn, with the focus on mouth, nose scrunched up and huge teeth exposed in a “smile.”",
+   "category": [
+    "Horse News"
+   ],
+   "id": "122617",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Jajajaja"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Jejejeje"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Suspirador"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Nombramos a nuestro bobo caballo de carreras:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Lo que me hace sonreir de oreja a oreja"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "A suited hand unclipping a red rope from a metal stanchion, with red carpeting beyond.",
+   "category": [
+    "Showbiz"
+   ],
+   "id": "122618",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Ronald McDonald"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Oh, disculpa, no te reconocí Sr. ..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "chads"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Este es un evento EXCLUSIVO solo para..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Street sign for Hollywood Boulevard, with tall palm trees and bright blue sky behind it.",
+   "category": [
+    "Showbiz"
+   ],
+   "id": "122619",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Pronto, todos sabrán mi nombre..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "los restaurantes a los que fue George Clooney",
+      "señales de tránsito"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Bienvenido a Hollywood, Tierra de…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Yo, Nikki Blonsky, de la película [i]Hairspray[/i]",
+      "¡Dale, adivina!"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Adivina quién acaba de recibir una estrella en el paseo de la fama de Hollywood!"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Blonde woman in a black limo with half-open window hides her face with a black-gloved hand, with twilight city skyline behind.",
+   "category": [
+    "Showbiz"
+   ],
+   "id": "122620",
+   "prompts": [
+    {
+     "adultContent": true,
+     "decoys": [
+      "un muñeco tamaño real de ti mismo"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Los medios te encontraron acurrucado junto a..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "colaboraciones pagas"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡OMG! Me encanta tu trabajo en..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "breve contacto visual"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "NO MÁS FOTOS. Pero, voy a permitir..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "An anonymous woman in a pink dress walks a red carpet while male photographers point big cameras at her.",
+   "category": [
+    "Showbiz"
+   ],
+   "id": "122621",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "entradas para los verdaderos Óscars secretos",
+      "una botella para el pipi"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Las bolsas de regalo de los Óscars incluyen…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "¡nariz nueva!"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡VEN AQUÍ! MUÉSTRANOS ESA HERMOSA..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Civil #2"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡OH POR DIOS! ¡¡¡¡ES ELLA!!!!"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "A pop singer in a lace and denim stage outfit with one arm raised, with fans’ hands outstretched towards her.",
+   "category": [
+    "Showbiz"
+   ],
+   "id": "122622",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Dejo La Música"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Mi próxima canción se llama..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Esta va para..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "A crowd of teen fans holds out hands and autograph books to a celebrity on the other side of a velvet rope.",
+   "category": [
+    "Showbiz"
+   ],
+   "id": "122623",
+   "prompts": [
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Podrías por favor dedicar esta a..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "stalkeando gente famosa"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Hasta las más grandes celebridades comenzaron…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "el sustituto"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Chicas, chicas, relájense! Solo soy..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "One hand about to knock on a red door with a gold glittery star on it, and the other hand holding an autograph book and pen.",
+   "category": [
+    "Showbiz"
+   ],
+   "id": "122624",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "no esté en ninguna lista rara",
+      "sea más lindo en persona"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Hora de conocer a otro héroe, espero que..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "pedazo de papel que toqué",
+      "pollo de rotisería"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "No doy autógrafos. Aquí tienes un…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Lo voy a hacer igual"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Odio molestarte, pero..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE",
+   "x": false
+  },
+  {
+   "altText": "From behind, a model in a gown walks a white runway while fancy onlookers take notes.",
+   "category": [
+    "Showbiz"
+   ],
+   "id": "122625",
+   "prompts": [
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "La nueva tendencia del momento es..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "No soy solo modelo. También soy..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "el ratón que hizo el vestido de Cenicienta",
+      "mi hija. compórtate."
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Este es un diseño original de…"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "A man in a tuxedo in front of a red stage curtain with a mic on a stand holds up an envelope with a gold seal.",
+   "category": [
+    "Showbiz"
+   ],
+   "id": "122626",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "les gané, na na na na na na"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "A mis compañeros nominados: yo…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Desperdicio de 40 millones de dólares"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Tu película ha sido nominada a Mejor…"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "A Brittany Spaniel, a white and brown dog, looking happy on a blue-draped stage with an enormous prize ribbon in front.",
+   "category": [
+    "Contest Winner"
+   ],
+   "id": "122627",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Acento alemán"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Tu perro tiene un PERFECTO…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "se anotó a esta competencia"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Este es el único perro en el MUNDO que..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Focus on a red, lighted “on air” sign while a woman in the background with a pro mic puts on headphones.",
+   "category": [
+    "Contest Winner"
+   ],
+   "id": "122628",
+   "prompts": [
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "¡Llamada #5! Te has ganado 2 entradas para…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "¡Adivina qué! Vas a ir a..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "nada en el gran esquema de cosas"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "¡Eres nuestro afortunado llamado número 7! Esto implica..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Excited, open-mouthed young man giving a thumbs-up while holding a giant novelty “lucky winner” check for $10,000.",
+   "category": [
+    "Contest Winner"
+   ],
+   "countrySpecific": false,
+   "id": "122629",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Chris Necesita Dinero"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Vamos a donar a tu caridad elegida:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡SOY RICO! AL FIN PUEDO..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Four fully dressed hot dogs, with gold, silver and bronze medals on red, white and blue ribbon next to them.",
+   "category": [
+    "Contest Winner"
+   ],
+   "id": "122630",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Big Mostaza"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Este concurso de comer perritos calientes está patrocinado por..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "dolores de pecho",
+      "la chica"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Solo el más rápido devorador de perritos calientes se queda..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Dapper smiling man in black tie in a spotlight with a stage curtain behind him pulling a card from an envelope.",
+   "category": [
+    "Contest Winner"
+   ],
+   "id": "122631",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Blanqueo Dental"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Ahora te corono Señorita…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "último mensaje en el chat grupal"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Es unánime, los jueces amaron tu…"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Photo of a young man in dress shirt, tie and a tall, pointed white paper dunce cap, holding his chin in his hands sadly.",
+   "category": [
+    "BOOM Roasted"
+   ],
+   "id": "122632",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "la vida tiene un sentido"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Eres tan tonto, que probablemente crees que…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "no va a lograrlo"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Lo que escribieron los profes en tu boletín:"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Photo from below of four people in business suits, standing in a circle pointing downward at the viewer and smiling.",
+   "category": [
+    "BOOM Roasted"
+   ],
+   "id": "122633",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "poesía sincera"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡JAJA! Todos vimos tu..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "tu nombre, pero con tono burlón"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "A tu espalda, te llamamos..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Hand giving a thumbs down on a plain blue background.",
+   "category": [
+    "BOOM Roasted"
+   ],
+   "id": "122634",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Eres más inútil que…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡BUUU! Odiamos tu..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Photo of a Jack Russell dog, looking to the side warily, mouth slightly open with a few teeth bared in a confused way.",
+   "category": [
+    "BOOM Roasted"
+   ],
+   "id": "122635",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "no deberían dejarte salir afuera"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Eres como un perro porque..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Te veo y pienso..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Sin ofender, pero..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "A handheld microphone midair after being dropped by the male hand above it.",
+   "category": [
+    "BOOM Roasted"
+   ],
+   "id": "122636",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "te ama"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "Tu mamá llamó. Dijo que..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "Dos palabras para describirte:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "¿Sabes lo que necesitas?"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Detailed 19th century illustration of an Egyptian pharaoh attended by two servants, one with a feather fan.",
+   "category": [
+    "Ancient Egypt"
+   ],
+   "id": "122637",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "un portfolio diverso"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Tu faraón COMANDA que construyas…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "coma"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Soy un faraón buena onda. Le permito a mi gente que..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "pantalón suavecito"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Sirviente! Tráeme mi..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Black-and-white photo of a man’s face, his eyes wide, dimly lit from above so only the upper part is visible.",
+   "category": [
+    "I'M TRAPPED IN THIS CARD!"
+   ],
+   "id": "122638",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "agarrarte."
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Libérame. Prometo no..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "mmmm sííííí"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Acércate..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Puppet-like 3D render of a man in a white shirt and tie with a very long nose, smiling uncomfortably.",
+   "category": [
+    "Fairy Tales"
+   ],
+   "id": "122639",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "estorbo"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Cuando crezca, quiero ser un verdadero..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Deseo, oh, desearía, tener..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "He mentido sobre..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "A man in fluffy slippers and a giraffe-print robe, holding a newspaper and knocking on a hotel room door.",
+   "category": [
+    "Hey Neighbor"
+   ],
+   "id": "122640",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "¡¿¡¿party rockear?!?!"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Son las 3 de la mañana! Puedes parar de..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Me quedé afuera! Puedo usar tu..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "A lifeguard on chair, blowing his whistle and pointing sternly out of view.",
+   "category": [
+    "Summer"
+   ],
+   "id": "122641",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "vincularse"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Fiuuuuuu! Absolutamente NADA de..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Hay algo en la piscina! Es..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Vintage lineart of a man grilling outside in an apron and chef hat while smoking a pipe, while a smiling boy looks on.",
+   "category": [
+    "Summer"
+   ],
+   "id": "122642",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "una obligatoria foto familiar"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Únetenos en el patio para…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "periódicos viejos"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡VEN AQUÍ! Estoy asando unos..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Haciendo un asado en el living",
+      "Pensando en hacer una maestría"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Ahora no, hijo, estoy…"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Cartoony drawing of a happy girl with braided hair on a pink innertube, blue swoops representing moving water.",
+   "category": [
+    "Summer"
+   ],
+   "id": "122643",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "una deuda impagable",
+      "La tumba de Montezuma",
+      "El año 1883"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡No puede ser! Este tobogán acuático te lleva directo a…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Un mal nombre para un parque acuático"
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Suburban front lawn with folding table with handwritten “Lemonade 50 cents” sign, set with glass jug and cups.",
+   "category": [
+    "Summer"
+   ],
+   "countrySpecific": true,
+   "id": "122644",
+   "prompts": [
+    {
+     "adultContent": true,
+     "decoys": [
+      "pagarle la fianza a papá"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "¡Tengo limonada! Las ganancias van a…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "competir con Nestlé"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "Disculpas, nos acaban de clausurar por..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "diversión"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "La limonada son 10 centavos, pero hay un extra por..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Rear view of two women driving a vintage convertible through the desert, passenger with a paper map spread out.",
+   "category": [
+    "Summer"
+   ],
+   "id": "122645",
+   "prompts": [
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Nada como un viaje en auto a..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "un amigo de repuesto"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Y nos vamos! Espero que te hayas acordado de empacar..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Sintiendo el viento en el pelo, la radio encendida, y..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Cool 2000s teen in a midair jump while doing a skateboard flip in an urban plaza.",
+   "category": [
+    "Summer"
+   ],
+   "id": "122646",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "gravedad",
+      "fingir que sé leer"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Vamoo! No más escuela, no más…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "La Presa Hoover",
+      "Ancianos"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Te invito a verme saltar sobre…"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "A este truco lo llamo El..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Smiling preteens on a bustling 1980s beach, one holding a kickboard.",
+   "category": [
+    "Summer"
+   ],
+   "id": "122647",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "nada. vivíamos en Alaska."
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "En mi época, el verano significaba..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Ronald Reagan"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Algo que verías en la playa en los ’80"
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Happy people sitting around an outdoor party table at twilight, with party bunting and lights above them.",
+   "category": [
+    "Summer"
+   ],
+   "id": "122648",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "muchas personas en la cárcel"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Las mejores noches de verano terminan con..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "ir a la playa que te envejece"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Antes que se acabe el verano, TENEMOS que..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "Overhead view of young barefoot people in swimsuits playing foosball.",
+   "category": [
+    "Summer"
+   ],
+   "id": "122649",
+   "prompts": [
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "La única forma que este día podría mejorar es..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Págame Lo Del Uber"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¡Inventé un nuevo juego! Se llama..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "A long stone corridor in a castle  with a high, arched ceiling, lit in blue at the entry and yellow further down.",
+   "category": [
+    "Join Our Cult"
+   ],
+   "id": "122650",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "lugar de yogur helado"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "De día, sociedad secreta. De noche..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Di la frase secreta para entrar:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Aquí es donde los miembros nos reunimos para..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE",
+   "x": true
+  },
+  {
+   "altText": "Shirtless man in a hot pink coat wearing a giant, cartoony panda head, both fists raised.",
+   "category": [
+    "Animal Costumes"
+   ],
+   "id": "122797",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "disfrutarlo"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Si peleamos, vamos a..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Parranda-panda"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Mi nueva discoteca se llama..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK",
+   "x": true
+  },
+  {
+   "altText": "Shirtless, hairy-chested man with tattoos down both arms wearing a white rubber rabbit mask.",
+   "category": [
+    "Animal Costumes"
+   ],
+   "id": "122798",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Soy un wonejo malo"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Querido Señor Policía..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "una tortuga"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Mi próximo tatuaje:"
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "los balines"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Oye, lamento mucho..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE",
+   "x": true
+  },
+  {
+   "altText": "Person in floral Hawaiian shirt and slightly sad-looking rubber lion mask with faux fur edges.",
+   "category": [
+    "Animal Costumes"
+   ],
+   "id": "122799",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "mundo"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "¿Yo? Soy el Rey del..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Las bolas de pelo"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Me siento triste por..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Real head of a long-haired cat with bright green eyes edited onto body of a woman in a cozy cardigan sweater.",
+   "category": [
+    "Animal Costumes"
+   ],
+   "id": "122800",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "Comer ratones"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Votado más probable en..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "Á-gata"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Si necesitas saberlo, mi nombre es..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "destrucción"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "No puedo dejar de pensar en..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK"
+  },
+  {
+   "altText": "Person in pig mask, party dress and heels sitting coyly, hands on their knees, on a fancy chair next to a crystal chandelier.",
+   "category": [
+    "Animal Costumes"
+   ],
+   "id": "122801",
+   "prompts": [
+    {
+     "adultContent": true,
+     "decoys": [
+      "revolvarnos en el lodo"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "En nuestra primera cita, vamos a..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "haciendo el tocino"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "Amasé mi fortuna..."
+      }
+     ]
+    }
+   ],
+   "textColor": "BLACK",
+   "x": true
+  },
+  {
+   "altText": "Person in homemade mouse costume with long foam strip hair, face paint and weird cartoon eye stickers over their eyes.",
+   "category": [
+    "Animal Costumes"
+   ],
+   "id": "122802",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "¡No sé cómo estoy vestido!"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Ayúdenme..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "No tengo más ropa"
+     ],
+     "messages": [
+      {
+       "position": "TOP",
+       "text": "Llevo esto puesto porque..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
+  },
+  {
+   "altText": "A person in a pink rabbit costume complete with furry gloves, mid-jump with arms wide, in a small apartment.",
+   "category": [
+    "Animal Costumes"
+   ],
+   "id": "122803",
+   "prompts": [
+    {
+     "adultContent": false,
+     "decoys": [
+      "¡zanahorias frescas!"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "No puedo creer que este departamento tiene..."
+      }
+     ]
+    },
+    {
+     "adultContent": false,
+     "decoys": [
+      "pero estoy empapado"
+     ],
+     "messages": [
+      {
+       "position": "BOTTOM",
+       "text": "Celebramos..."
+      }
+     ]
+    }
+   ],
+   "textColor": "WHITE"
   }
  ]
 }

@@ -160,21 +160,6 @@
   {
    "decoys": [
     {
-     "punchlineDecoy": "parecido a la mantequilla",
-     "setupDecoy": "no sea mantequilla"
-    },
-    {
-     "punchlineDecoy": "loco",
-     "setupDecoy": "estoy atrapado en este objeto"
-    }
-   ],
-   "id": "119525",
-   "prompt": "¡Guau, no puedo creer que {{BLANK}}!",
-   "punchline": "Es tan"
-  },
-  {
-   "decoys": [
-    {
      "punchlineDecoy": "nacer rico",
      "setupDecoy": "con tu vida"
     },
